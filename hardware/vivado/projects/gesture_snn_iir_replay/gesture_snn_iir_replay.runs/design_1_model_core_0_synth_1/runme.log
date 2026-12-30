@@ -1,0 +1,1086 @@
+
+*** Running vivado
+    with args -log design_1_model_core_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_model_core_0.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 24 21:48:03 2026
+# Process ID         : 1437671
+# Current directory  : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.runs/design_1_model_core_0_synth_1
+# Command line       : vivado -log design_1_model_core_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_model_core_0.tcl
+# Log file           : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.runs/design_1_model_core_0_synth_1/design_1_model_core_0.vds
+# Journal file       : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.runs/design_1_model_core_0_synth_1/vivado.jou
+# Running On         : yoga
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 445 w/ Radeon 840M
+# CPU Frequency      : 3149.908 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 32929 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41519 MB
+# Available Virtual  : 24015 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Dec 24 21:48:03 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_model_core_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:07 . Memory (MB): peak = 1713.527 ; gain = 268.059 ; free physical = 11885 ; free virtual = 20436
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/snn_accel/build_iir/hls/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/iir_filter/build_syn/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip'.
+Command: synth_design -top design_1_model_core_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1438103
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 2428.473 ; gain = 524.398 ; free physical = 6486 ; free virtual = 15037
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_model_core_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ip/design_1_model_core_0/synth/design_1_model_core_0.vhd:121]
+	Parameter C_S_AXI_CONTROL_ADDR_WIDTH bound to: 8 - type: integer 
+	Parameter C_S_AXI_CONTROL_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_GMEM_ID_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_GMEM_ADDR_WIDTH bound to: 64 - type: integer 
+	Parameter C_M_AXI_GMEM_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_GMEM_AWUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_GMEM_ARUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_GMEM_WUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_GMEM_RUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_GMEM_BUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_GMEM_USER_VALUE bound to: 0 - type: integer 
+	Parameter C_M_AXI_GMEM_PROT_VALUE bound to: 0 - type: integer 
+	Parameter C_M_AXI_GMEM_CACHE_VALUE bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:11' bound to instance 'U0' of component 'snn_accel_iir' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ip/design_1_model_core_0/synth/design_1_model_core_0.vhd:299]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:95]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1294]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:31]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_1_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1310]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_2_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1326]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_0_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1342]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_1_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1358]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_2_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1374]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_0_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1390]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_1_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1406]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_2_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1422]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_0_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1438]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_1_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1454]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_2_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1470]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_0_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1486]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_1_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1502]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_2_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1518]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_0_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1534]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_1_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1550]
+	Parameter DataWidth bound to: 16 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W.vhd:11' bound to instance 'p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_2_U' of component 'snn_accel_iir_p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_RAM_2P_BRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1566]
+	Parameter DataWidth bound to: 32 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W.vhd:11' bound to instance 'v1_U' of component 'snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1582]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W.vhd:31]
+	Parameter DataWidth bound to: 32 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W.vhd:11' bound to instance 'v2_U' of component 'snn_accel_iir_v1_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1598]
+	Parameter DataWidth bound to: 1 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W.vhd:11' bound to instance 'spk1_U' of component 'snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1614]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W.vhd:31]
+	Parameter DataWidth bound to: 1 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W.vhd:11' bound to instance 'spk2_U' of component 'snn_accel_iir_spk1_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1630]
+	Parameter DataWidth bound to: 32 - type: integer 
+	Parameter AddressRange bound to: 5 - type: integer 
+	Parameter AddressWidth bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W.vhd:11' bound to instance 'vo_U' of component 'snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1646]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W.vhd:31]
+	Parameter DataWidth bound to: 32 - type: integer 
+	Parameter AddressRange bound to: 5 - type: integer 
+	Parameter AddressWidth bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W.vhd:11' bound to instance 'logits_U' of component 'snn_accel_iir_vo_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1662]
+	Parameter DataWidth bound to: 12 - type: integer 
+	Parameter AddressRange bound to: 50 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_enc_mask_RAM_2P_LUTRAM_1R1W' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_enc_mask_RAM_2P_LUTRAM_1R1W.vhd:11' bound to instance 'enc_mask_U' of component 'snn_accel_iir_enc_mask_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1678]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_enc_mask_RAM_2P_LUTRAM_1R1W' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_enc_mask_RAM_2P_LUTRAM_1R1W.vhd:31]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_enc_mask_RAM_2P_LUTRAM_1R1W' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_enc_mask_RAM_2P_LUTRAM_1R1W.vhd:31]
+	Parameter DataWidth bound to: 5 - type: integer 
+	Parameter AddressRange bound to: 5 - type: integer 
+	Parameter AddressWidth bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_iir_weights_L3_B_ROM_AUTO_1R' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_iir_weights_L3_B_ROM_AUTO_1R.vhd:10' bound to instance 'snn_iir_weights_L3_B_U' of component 'snn_accel_iir_snn_iir_weights_L3_B_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1694]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_iir_weights_L3_B_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_iir_weights_L3_B_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_iir_weights_L3_B_ROM_AUTO_1R' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_iir_weights_L3_B_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_31_1_fu_390' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1706]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1.vhd:141]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 1 - type: integer 
+	Parameter din0_WIDTH bound to: 8 - type: integer 
+	Parameter din1_WIDTH bound to: 10 - type: integer 
+	Parameter dout_WIDTH bound to: 17 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_mul_8ns_10ns_17_1_1' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_mul_8ns_10ns_17_1_1.vhd:7' bound to instance 'mul_8ns_10ns_17_1_1_U1' of component 'snn_accel_iir_mul_8ns_10ns_17_1_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1.vhd:322]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_mul_8ns_10ns_17_1_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_mul_8ns_10ns_17_1_1.vhd:23]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_mul_8ns_10ns_17_1_1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_mul_8ns_10ns_17_1_1.vhd:23]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1.vhd:334]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:39]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:39]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1.vhd:141]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_37_2_fu_433' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1834]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2.vhd:38]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2.vhd:106]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_37_2.vhd:38]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_44_3_fu_445' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1859]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3.vhd:30]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3.vhd:94]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_44_3.vhd:30]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_58_5_fu_453' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1876]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5.vhd:86]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5.vhd:393]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_58_5.vhd:86]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_fu_498' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1949]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:37]
+	Parameter DataWidth bound to: 7 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_snn_iir_weights_L1_B_Rbkb' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_snn_iir_weights_L1_B_Rbkb.vhd:10' bound to instance 'snn_iir_weights_L1_B_U' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_snn_iir_weights_L1_B_Rbkb' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:242]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_snn_iir_weights_L1_B_Rbkb' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_snn_iir_weights_L1_B_Rbkb.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_snn_iir_weights_L1_B_Rbkb' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_snn_iir_weights_L1_B_Rbkb.vhd:28]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 768 - type: integer 
+	Parameter AddressWidth bound to: 10 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_L1_W_ROM_AUTO_1R' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_L1_W_ROM_AUTO_1R.vhd:10' bound to instance 'L1_W_U' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_L1_W_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:254]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_L1_W_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_L1_W_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_L1_W_ROM_AUTO_1R' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_L1_W_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:266]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:37]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_fu_514' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1973]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:39]
+	Parameter DataWidth bound to: 6 - type: integer 
+	Parameter AddressRange bound to: 64 - type: integer 
+	Parameter AddressWidth bound to: 6 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_snn_iir_weights_L2cud' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_snn_iir_weights_L2cud.vhd:10' bound to instance 'snn_iir_weights_L2_B_U' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_snn_iir_weights_L2cud' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:233]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_snn_iir_weights_L2cud' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_snn_iir_weights_L2cud.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_snn_iir_weights_L2cud' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_snn_iir_weights_L2cud.vhd:28]
+	Parameter DataWidth bound to: 9 - type: integer 
+	Parameter AddressRange bound to: 4096 - type: integer 
+	Parameter AddressWidth bound to: 12 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_L2_W_ROM_AUTO_1R' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_L2_W_ROM_AUTO_1R.vhd:10' bound to instance 'L2_W_U' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_L2_W_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:245]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_L2_W_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_L2_W_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_L2_W_ROM_AUTO_1R' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_L2_W_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:257]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:39]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_fu_530' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:1999]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13.vhd:29]
+	Parameter DataWidth bound to: 8 - type: integer 
+	Parameter AddressRange bound to: 320 - type: integer 
+	Parameter AddressWidth bound to: 9 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_L3_W_ROM_AUTO_1R' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_L3_W_ROM_AUTO_1R.vhd:10' bound to instance 'L3_W_U' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_L3_W_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13.vhd:126]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_L3_W_ROM_AUTO_1R' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_L3_W_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_L3_W_ROM_AUTO_1R' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13_L3_W_ROM_AUTO_1R.vhd:28]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13.vhd:138]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13.vhd:29]
+INFO: [Synth 8-3491] module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14.vhd:11' bound to instance 'grp_snn_accel_iir_Pipeline_VITIS_LOOP_162_14_fu_541' of component 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:2015]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14.vhd:32]
+INFO: [Synth 8-3491] module 'snn_accel_iir_flow_control_loop_pipe_sequential_init' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_flow_control_loop_pipe_sequential_init.vhd:13' bound to instance 'flow_control_loop_pipe_sequential_init_U' of component 'snn_accel_iir_flow_control_loop_pipe_sequential_init' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14.vhd:116]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_162_14.vhd:32]
+	Parameter C_S_AXI_ADDR_WIDTH bound to: 8 - type: integer 
+	Parameter C_S_AXI_DATA_WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_control_s_axi' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:12' bound to instance 'control_s_axi_U' of component 'snn_accel_iir_control_s_axi' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:2034]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_control_s_axi' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:104]
+	Parameter MEM_STYLE bound to: auto - type: string 
+	Parameter MEM_TYPE bound to: S2P - type: string 
+	Parameter BYTE_WIDTH bound to: 8 - type: integer 
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter BYTES bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 4 - type: integer 
+	Parameter AWIDTH bound to: 2 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_control_s_axi_ram' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:765' bound to instance 'int_activity_out' of component 'snn_accel_iir_control_s_axi_ram' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:228]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_control_s_axi_ram' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:790]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_control_s_axi_ram' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:790]
+	Parameter MEM_STYLE bound to: auto - type: string 
+	Parameter MEM_TYPE bound to: S2P - type: string 
+	Parameter BYTE_WIDTH bound to: 8 - type: integer 
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter BYTES bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 5 - type: integer 
+	Parameter AWIDTH bound to: 3 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_control_s_axi_ram' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:765' bound to instance 'int_logits_out' of component 'snn_accel_iir_control_s_axi_ram' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:251]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_control_s_axi_ram__parameterized1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:790]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_control_s_axi_ram__parameterized1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:790]
+	Parameter MEM_STYLE bound to: auto - type: string 
+	Parameter MEM_TYPE bound to: S2P - type: string 
+	Parameter BYTE_WIDTH bound to: 8 - type: integer 
+	Parameter WIDTH bound to: 32 - type: integer 
+	Parameter BYTES bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 25 - type: integer 
+	Parameter AWIDTH bound to: 5 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_control_s_axi_ram' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:765' bound to instance 'int_enc_out' of component 'snn_accel_iir_control_s_axi_ram' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:274]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_control_s_axi_ram__parameterized3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:790]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_control_s_axi_ram__parameterized3' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:790]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_control_s_axi' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:104]
+	Parameter CONSERVATIVE bound to: 1 - type: integer 
+	Parameter USER_MAXREQS bound to: 7 - type: integer 
+	Parameter MAX_READ_BURST_LENGTH bound to: 16 - type: integer 
+	Parameter MAX_WRITE_BURST_LENGTH bound to: 16 - type: integer 
+	Parameter C_M_AXI_ID_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_ADDR_WIDTH bound to: 64 - type: integer 
+	Parameter C_M_AXI_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter C_M_AXI_AWUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_ARUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_WUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_RUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_BUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_USER_VALUE bound to: 0 - type: integer 
+	Parameter C_PROT_VALUE bound to: 0 - type: integer 
+	Parameter C_CACHE_VALUE bound to: 3 - type: integer 
+	Parameter CH0_NUM_READ_OUTSTANDING bound to: 16 - type: integer 
+	Parameter CH0_NUM_WRITE_OUTSTANDING bound to: 16 - type: integer 
+	Parameter CH0_USER_RFIFONUM_WIDTH bound to: 10 - type: integer 
+	Parameter CH0_USER_DW bound to: 16 - type: integer 
+	Parameter CH0_USER_AW bound to: 64 - type: integer 
+	Parameter NUM_READ_OUTSTANDING bound to: 16 - type: integer 
+	Parameter NUM_WRITE_OUTSTANDING bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:11' bound to instance 'gmem_m_axi_U' of component 'snn_accel_iir_gmem_m_axi' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:2080]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:117]
+	Parameter C_TARGET_ADDR bound to: 0 - type: integer 
+	Parameter NUM_READ_OUTSTANDING bound to: 16 - type: integer 
+	Parameter MAX_READ_BURST_LENGTH bound to: 16 - type: integer 
+	Parameter BUS_ADDR_WIDTH bound to: 64 - type: integer 
+	Parameter BUS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter USER_DW bound to: 16 - type: integer 
+	Parameter USER_AW bound to: 64 - type: integer 
+	Parameter USER_LEN_WIDTH bound to: 32 - type: integer 
+	Parameter USER_MAXREQS bound to: 7 - type: integer 
+	Parameter USER_RFIFONUM_WIDTH bound to: 10 - type: integer 
+	Parameter BUFFER_IMPL bound to: block - type: string 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_load' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:383' bound to instance 'load_unit_0' of component 'snn_accel_iir_gmem_m_axi_load' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:282]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_load' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:420]
+	Parameter DATA_WIDTH bound to: 96 - type: integer 
+	Parameter ADDR_WIDTH bound to: 3 - type: integer 
+	Parameter DEPTH bound to: 7 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_fifo' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2629' bound to instance 'fifo_rreq' of component 'snn_accel_iir_gmem_m_axi_fifo' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:529]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_fifo' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter DATA_WIDTH bound to: 96 - type: integer 
+	Parameter ADDR_WIDTH bound to: 3 - type: integer 
+	Parameter DEPTH bound to: 7 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_srl' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2915' bound to instance 'U_ffo_srl' of component 'snn_accel_iir_gmem_m_axi_srl' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2808]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_srl' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2931]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_srl' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2931]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_fifo' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter MEM_STYLE bound to: block - type: string 
+	Parameter DATA_WIDTH bound to: 34 - type: integer 
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+	Parameter DEPTH bound to: 256 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_fifo' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2629' bound to instance 'buff_rdata' of component 'snn_accel_iir_gmem_m_axi_fifo' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:607]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_fifo__parameterized1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter MEM_STYLE bound to: block - type: string 
+	Parameter DATA_WIDTH bound to: 34 - type: integer 
+	Parameter ADDR_WIDTH bound to: 8 - type: integer 
+	Parameter DEPTH bound to: 256 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_mem' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2965' bound to instance 'U_ffo_mem' of component 'snn_accel_iir_gmem_m_axi_mem' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2863]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_mem' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2983]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_mem' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2983]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_fifo__parameterized1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter DATA_WIDTH bound to: 2 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_fifo' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2629' bound to instance 'rreq_offset' of component 'snn_accel_iir_gmem_m_axi_fifo' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:705]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_fifo__parameterized3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter DATA_WIDTH bound to: 2 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_srl' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2915' bound to instance 'U_ffo_srl' of component 'snn_accel_iir_gmem_m_axi_srl' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2808]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_srl__parameterized1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2931]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_srl__parameterized1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2931]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_fifo__parameterized3' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter DATA_WIDTH bound to: 33 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_reg_slice' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2504' bound to instance 'rs_rdata_int' of component 'snn_accel_iir_gmem_m_axi_reg_slice' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:722]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_reg_slice' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2521]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_reg_slice' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2521]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_load' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:420]
+	Parameter C_M_AXI_ID_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_ARUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_AXI_RUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_USER_VALUE bound to: 0 - type: integer 
+	Parameter C_PROT_VALUE bound to: 0 - type: integer 
+	Parameter C_CACHE_VALUE bound to: 3 - type: integer 
+	Parameter BUS_ADDR_WIDTH bound to: 64 - type: integer 
+	Parameter BUS_DATA_WIDTH bound to: 32 - type: integer 
+	Parameter USER_LEN_WIDTH bound to: 32 - type: integer 
+	Parameter MAX_READ_BURST_LENGTH bound to: 16 - type: integer 
+	Parameter NUM_READ_OUTSTANDING bound to: 16 - type: integer 
+	Parameter ID0_NUM_READ_OUTSTANDING bound to: 16 - type: integer 
+	Parameter NUM_READ_PORTS bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_read' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:996' bound to instance 'bus_read' of component 'snn_accel_iir_gmem_m_axi_read' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:324]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_read' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1047]
+	Parameter ID_WIDTH bound to: 1 - type: integer 
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter ADDR_WIDTH bound to: 64 - type: integer 
+	Parameter LEN_WIDTH bound to: 32 - type: integer 
+	Parameter MAX_BURST_LENGTH bound to: 16 - type: integer 
+	Parameter NUM_PORTS bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_burst_converter' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1322' bound to instance 'rreq_burst_conv' of component 'snn_accel_iir_gmem_m_axi_burst_converter' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1213]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_burst_converter' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1352]
+	Parameter ID_WIDTH bound to: 1 - type: integer 
+	Parameter DATA_WIDTH bound to: 32 - type: integer 
+	Parameter ADDR_WIDTH bound to: 64 - type: integer 
+	Parameter LEN_WIDTH bound to: 32 - type: integer 
+	Parameter MAX_BURST_LENGTH bound to: 16 - type: integer 
+	Parameter NUM_PORTS bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_burst_sequential' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2078' bound to instance 'burst_sequential' of component 'snn_accel_iir_gmem_m_axi_burst_sequential' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1445]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_burst_sequential' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2107]
+	Parameter DATA_WIDTH bound to: 97 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_reg_slice' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2504' bound to instance 'rs_req' of component 'snn_accel_iir_gmem_m_axi_reg_slice' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2199]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2521]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2521]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_burst_sequential' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2107]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_burst_converter' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1352]
+	Parameter DATA_WIDTH bound to: 34 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_reg_slice' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2504' bound to instance 'rs_rdata' of component 'snn_accel_iir_gmem_m_axi_reg_slice' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1244]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2521]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized3' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2521]
+	Parameter DATA_WIDTH bound to: 1 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_fifo' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2629' bound to instance 'fifo_rctl' of component 'snn_accel_iir_gmem_m_axi_fifo' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1258]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_fifo__parameterized5' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter DATA_WIDTH bound to: 1 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_srl' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2915' bound to instance 'U_ffo_srl' of component 'snn_accel_iir_gmem_m_axi_srl' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2808]
+INFO: [Synth 8-638] synthesizing module 'snn_accel_iir_gmem_m_axi_srl__parameterized3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2931]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_srl__parameterized3' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2931]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_fifo__parameterized5' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2648]
+	Parameter DATA_WIDTH bound to: 1 - type: integer 
+	Parameter ADDR_WIDTH bound to: 4 - type: integer 
+	Parameter DEPTH bound to: 16 - type: integer 
+INFO: [Synth 8-3491] module 'snn_accel_iir_gmem_m_axi_fifo' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:2629' bound to instance 'fifo_burst' of component 'snn_accel_iir_gmem_m_axi_fifo' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1275]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi_read' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:1047]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir_gmem_m_axi' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_gmem_m_axi.vhd:117]
+INFO: [Synth 8-256] done synthesizing module 'snn_accel_iir' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir.vhd:95]
+INFO: [Synth 8-256] done synthesizing module 'design_1_model_core_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ip/design_1_model_core_0/synth/design_1_model_core_0.vhd:121]
+INFO: [Synth 8-6014] Unused sequential element v1_addr_reg_621_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:460]
+INFO: [Synth 8-6014] Unused sequential element v1_addr_reg_621_pp0_iter3_reg_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:461]
+INFO: [Synth 8-6014] Unused sequential element v1_addr_reg_621_pp0_iter4_reg_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9.vhd:462]
+INFO: [Synth 8-6014] Unused sequential element v2_addr_reg_573_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:450]
+INFO: [Synth 8-6014] Unused sequential element v2_addr_reg_573_pp0_iter3_reg_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:451]
+INFO: [Synth 8-6014] Unused sequential element v2_addr_reg_573_pp0_iter4_reg_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11.vhd:452]
+WARNING: [Synth 8-3848] Net q0 in module/entity snn_accel_iir_control_s_axi_ram does not have driver. [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:780]
+WARNING: [Synth 8-3848] Net q0 in module/entity snn_accel_iir_control_s_axi_ram__parameterized1 does not have driver. [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:780]
+WARNING: [Synth 8-3848] Net q0 in module/entity snn_accel_iir_control_s_axi_ram__parameterized3 does not have driver. [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:780]
+INFO: [Synth 8-6014] Unused sequential element int_ap_done_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:485]
+INFO: [Synth 8-6014] Unused sequential element int_enc_out_shift0_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_control_s_axi.vhd:749]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-7129] Port in_BUS_RID[0] in module snn_accel_iir_gmem_m_axi_read is either unconnected or has no load
+INFO: [Synth 8-7129] Port in_BUS_RRESP[1] in module snn_accel_iir_gmem_m_axi_read is either unconnected or has no load
+INFO: [Synth 8-7129] Port in_BUS_RRESP[0] in module snn_accel_iir_gmem_m_axi_read is either unconnected or has no load
+INFO: [Synth 8-7129] Port in_BUS_RUSER[0] in module snn_accel_iir_gmem_m_axi_read is either unconnected or has no load
+INFO: [Synth 8-7129] Port AWREADY in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port WREADY in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port BID[0] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port BRESP[1] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port BRESP[0] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port BUSER[0] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port BVALID in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[63] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[62] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[61] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[60] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[59] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[58] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[57] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[56] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[55] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[54] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[53] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[52] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[51] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[50] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[49] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[48] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[47] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[46] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[45] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[44] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[43] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[42] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[41] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[40] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[39] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[38] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[37] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[36] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[35] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[34] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[33] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[32] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[31] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[30] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[29] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[28] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[27] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[26] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[25] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[24] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[23] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[22] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[21] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[20] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[19] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[18] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[17] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[16] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[15] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[14] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[13] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[12] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[11] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[10] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[9] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[8] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[7] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[6] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[5] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[4] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[3] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[2] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[1] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWADDR[0] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[31] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[30] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[29] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[28] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[27] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[26] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[25] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[24] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[23] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[22] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[21] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[20] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[19] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[18] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[17] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[16] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[15] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[14] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[13] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[12] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[11] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[10] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[9] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[8] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Synth 8-7129] Port I_CH0_AWLEN[7] in module snn_accel_iir_gmem_m_axi is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2561.410 ; gain = 657.336 ; free physical = 5513 ; free virtual = 14070
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2573.285 ; gain = 669.211 ; free physical = 5489 ; free virtual = 14046
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2573.285 ; gain = 669.211 ; free physical = 5489 ; free virtual = 14046
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 2573.285 ; gain = 0.000 ; free physical = 5450 ; free virtual = 14007
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ip/design_1_model_core_0/constraints/snn_accel_iir_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ip/design_1_model_core_0/constraints/snn_accel_iir_ooc.xdc] for cell 'U0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.runs/design_1_model_core_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.runs/design_1_model_core_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2681.117 ; gain = 0.000 ; free physical = 5124 ; free virtual = 13683
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.13 ; elapsed = 00:00:00.09 . Memory (MB): peak = 2681.152 ; gain = 0.000 ; free physical = 5109 ; free virtual = 13667
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2681.152 ; gain = 777.078 ; free physical = 4973 ; free virtual = 13540
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2689.121 ; gain = 785.047 ; free physical = 4973 ; free virtual = 13539
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:20 ; elapsed = 00:00:21 . Memory (MB): peak = 2689.121 ; gain = 785.047 ; free physical = 4970 ; free virtual = 13537
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3936] Found unconnected internal register 'tmp_reg_735_reg' and it is trimmed from '7' to '6' bits. [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.gen/sources_1/bd/design_1/ipshared/a477/hdl/vhdl/snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1.vhd:541]
+INFO: [Synth 8-802] inferred FSM for state register 'wstate_reg' in module 'snn_accel_iir_control_s_axi'
+INFO: [Synth 8-802] inferred FSM for state register 'rstate_reg' in module 'snn_accel_iir_control_s_axi'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'snn_accel_iir_gmem_m_axi_reg_slice'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized1'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized3'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                              001 |                              110
+*
+                  rdidle |                              010 |                              100
+                  rddata |                              100 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rstate_reg' using encoding 'one-hot' in module 'snn_accel_iir_control_s_axi'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                             0001 |                              011
+*
+                  wridle |                             0010 |                              000
+                  wrdata |                             0100 |                              001
+                  wrresp |                             1000 |                              010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'wstate_reg' using encoding 'one-hot' in module 'snn_accel_iir_control_s_axi'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    zero |                               00 |                               10
+                     one |                               10 |                               11
+                     two |                               01 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'snn_accel_iir_gmem_m_axi_reg_slice'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    zero |                               00 |                               10
+                     one |                               10 |                               11
+                     two |                               01 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized1'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    zero |                               00 |                               10
+                     one |                               10 |                               11
+                     two |                               01 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'snn_accel_iir_gmem_m_axi_reg_slice__parameterized3'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2689.121 ; gain = 785.047 ; free physical = 4906 ; free virtual = 13475
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   39 Bit       Adders := 2     
+	   4 Input   39 Bit       Adders := 2     
+	   5 Input   32 Bit       Adders := 1     
+	   3 Input   32 Bit       Adders := 4     
+	   2 Input   32 Bit       Adders := 8     
+	   2 Input   20 Bit       Adders := 1     
+	   3 Input   19 Bit       Adders := 6     
+	   2 Input   18 Bit       Adders := 6     
+	   2 Input   17 Bit       Adders := 6     
+	   2 Input   13 Bit       Adders := 1     
+	   2 Input   12 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 5     
+	   4 Input   10 Bit       Adders := 1     
+	   2 Input    9 Bit       Adders := 4     
+	   2 Input    8 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 7     
+	   2 Input    6 Bit       Adders := 4     
+	   2 Input    5 Bit       Adders := 6     
+	   5 Input    4 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 6     
+	   2 Input    3 Bit       Adders := 5     
+	   2 Input    2 Bit       Adders := 4     
+	   3 Input    2 Bit       Adders := 1     
+	   2 Input    1 Bit       Adders := 1     
++---XORs : 
+	   2 Input      1 Bit         XORs := 2     
++---Registers : 
+	               97 Bit    Registers := 2     
+	               96 Bit    Registers := 1     
+	               64 Bit    Registers := 6     
+	               63 Bit    Registers := 1     
+	               52 Bit    Registers := 1     
+	               35 Bit    Registers := 2     
+	               34 Bit    Registers := 3     
+	               33 Bit    Registers := 2     
+	               32 Bit    Registers := 34    
+	               30 Bit    Registers := 1     
+	               20 Bit    Registers := 2     
+	               18 Bit    Registers := 7     
+	               17 Bit    Registers := 6     
+	               16 Bit    Registers := 24    
+	               13 Bit    Registers := 1     
+	               12 Bit    Registers := 3     
+	               10 Bit    Registers := 9     
+	                9 Bit    Registers := 4     
+	                8 Bit    Registers := 8     
+	                7 Bit    Registers := 9     
+	                6 Bit    Registers := 15    
+	                5 Bit    Registers := 9     
+	                4 Bit    Registers := 11    
+	                3 Bit    Registers := 13    
+	                2 Bit    Registers := 7     
+	                1 Bit    Registers := 214   
++---RAMs : 
+	               8K Bit	(255 X 34 bit)          RAMs := 1     
+	              800 Bit	(50 X 16 bit)          RAMs := 18    
+	              800 Bit	(25 X 32 bit)          RAMs := 1     
+	              160 Bit	(5 X 32 bit)          RAMs := 1     
+	              128 Bit	(4 X 32 bit)          RAMs := 1     
++---ROMs : 
+	                    ROMs := 3     
++---Muxes : 
+	   2 Input   97 Bit        Muxes := 1     
+	   2 Input   64 Bit        Muxes := 4     
+	   2 Input   34 Bit        Muxes := 1     
+	   2 Input   33 Bit        Muxes := 1     
+	   2 Input   32 Bit        Muxes := 59    
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input   30 Bit        Muxes := 1     
+	   2 Input   27 Bit        Muxes := 1     
+	   2 Input   25 Bit        Muxes := 1     
+	   2 Input   22 Bit        Muxes := 1     
+	   2 Input   20 Bit        Muxes := 3     
+	   2 Input   19 Bit        Muxes := 6     
+	   2 Input   18 Bit        Muxes := 1     
+	   2 Input   14 Bit        Muxes := 1     
+	   2 Input   12 Bit        Muxes := 3     
+	   4 Input   12 Bit        Muxes := 2     
+	   2 Input   11 Bit        Muxes := 2     
+	   2 Input   10 Bit        Muxes := 8     
+	   2 Input    9 Bit        Muxes := 3     
+	   2 Input    8 Bit        Muxes := 9     
+	   4 Input    8 Bit        Muxes := 1     
+	   2 Input    7 Bit        Muxes := 3     
+	  65 Input    7 Bit        Muxes := 1     
+	  65 Input    6 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 5     
+	   6 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 3     
+	   4 Input    4 Bit        Muxes := 1     
+	   2 Input    4 Bit        Muxes := 6     
+	   2 Input    3 Bit        Muxes := 9     
+	   3 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 51    
+	   3 Input    2 Bit        Muxes := 9     
+	   4 Input    2 Bit        Muxes := 4     
+	   5 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 148   
+	   5 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+DSP Report: Generating DSP tmp_reg_735_reg, operation Mode is: ((A:0x156)*B)'.
+DSP Report: register tmp_reg_735_reg is absorbed into DSP tmp_reg_735_reg.
+DSP Report: operator mul_8ns_10ns_17_1_1_U1/tmp_product is absorbed into DSP tmp_reg_735_reg.
+INFO: [Synth 8-3332] Sequential element (FSM_onehot_rstate_reg[0]) is unused and will be removed from module snn_accel_iir_control_s_axi.
+INFO: [Synth 8-3332] Sequential element (FSM_onehot_wstate_reg[0]) is unused and will be removed from module snn_accel_iir_control_s_axi.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:36 ; elapsed = 00:00:38 . Memory (MB): peak = 2689.121 ; gain = 785.047 ; free physical = 4950 ; free virtual = 13524
+---------------------------------------------------------------------------------
+ Sort Area is  tmp_reg_735_reg_0 : 0 0 : 220 220 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++-------------------------------------------------------------------------+---------------+---------------+----------------+
+|Module Name                                                              | RTL Object    | Depth x Width | Implemented As | 
++-------------------------------------------------------------------------+---------------+---------------+----------------+
+|snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9     | L1_W_U/q0_reg | 1024x8        | Block RAM      | 
+|snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11 | L2_W_U/q0_reg | 4096x9        | Block RAM      | 
+|snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_135_13                   | L3_W_U/q0_reg | 512x8         | Block RAM      | 
++-------------------------------------------------------------------------+---------------+---------------+----------------+
+
+
+Block RAM: Preliminary Mapping Report (see note below)
++-------------------+--------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name        | RTL Object                                                               | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------+--------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0/control_s_axi_U | int_enc_out/write_p0.mem_reg                                             | 25 x 32(READ_FIRST)    | W |   | 25 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0/gmem_m_axi_U    | load_unit_0/buff_rdata/fifo_depth_gt1_gen.fifo_mem_gen.U_ffo_mem/mem_reg | 255 x 34(READ_FIRST)   | W |   | 255 x 34(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++-------------------+--------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+
+Distributed RAM: Preliminary Mapping Report (see note below)
++-------------------+-----------------------------------+----------------+----------------------+--------------+
+|Module Name        | RTL Object                        | Inference      | Size (Depth x Width) | Primitives   | 
++-------------------+-----------------------------------+----------------+----------------------+--------------+
+|U0/control_s_axi_U | int_logits_out/write_p0.mem_reg   | Implied        | 8 x 32               | RAM32M x 6   | 
+|U0/control_s_axi_U | int_activity_out/write_p0.mem_reg | Implied        | 4 x 32               | RAM32M x 6   | 
+|U0                 | v1_U/ram_reg                      | User Attribute | 64 x 32              | RAM64M x 11  | 
+|U0                 | v2_U/ram_reg                      | User Attribute | 64 x 32              | RAM64M x 11  | 
+|U0                 | spk1_U/ram_reg                    | User Attribute | 64 x 1               | RAM64M x 1   | 
+|U0                 | spk2_U/ram_reg                    | User Attribute | 64 x 1               | RAM64M x 1   | 
+|U0                 | logits_U/ram_reg                  | User Attribute | 8 x 32               | RAM32M x 6   | 
+|U0                 | vo_U/ram_reg                      | User Attribute | 8 x 32               | RAM32M x 6   | 
+|U0                 | enc_mask_U/ram_reg                | User Attribute | 64 x 12              | RAM64M x 4   | 
++-------------------+-----------------------------------+----------------+----------------------+--------------+
+
+Note: The table above is a preliminary report that shows the Distributed RAMs at the current stage of the synthesis flow. Some Distributed RAMs may be reimplemented as non Distributed RAM primitives later in the synthesis flow. Multiple instantiated RAMs are reported only once.
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++-----------------------------------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                                          | DSP Mapping    | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------------------------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1 | ((A:0x156)*B)' | 8      | 9      | -      | -      | 16     | 0    | 0    | -    | -    | -     | 1    | 0    | 
++-----------------------------------------------------+----------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:45 ; elapsed = 00:00:50 . Memory (MB): peak = 2792.121 ; gain = 888.047 ; free physical = 8474 ; free virtual = 17054
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:48 ; elapsed = 00:00:53 . Memory (MB): peak = 2847.168 ; gain = 943.094 ; free physical = 7808 ; free virtual = 16389
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++-------------------+--------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name        | RTL Object                                                               | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++-------------------+--------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_0_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_1_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0                 | p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_2_U/ram_reg                      | 50 x 16(READ_FIRST)    | W |   | 50 x 16(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0/control_s_axi_U | int_enc_out/write_p0.mem_reg                                             | 25 x 32(READ_FIRST)    | W |   | 25 x 32(WRITE_FIRST)   |   | R | Port A and B     | 1      | 0      | 
+|U0/gmem_m_axi_U    | load_unit_0/buff_rdata/fifo_depth_gt1_gen.fifo_mem_gen.U_ffo_mem/mem_reg | 255 x 34(READ_FIRST)   | W |   | 255 x 34(WRITE_FIRST)  |   | R | Port A and B     | 1      | 0      | 
++-------------------+--------------------------------------------------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+
+Distributed RAM: Final Mapping Report
++-------------------+-----------------------------------+----------------+----------------------+--------------+
+|Module Name        | RTL Object                        | Inference      | Size (Depth x Width) | Primitives   | 
++-------------------+-----------------------------------+----------------+----------------------+--------------+
+|U0/control_s_axi_U | int_logits_out/write_p0.mem_reg   | Implied        | 8 x 32               | RAM32M x 6   | 
+|U0/control_s_axi_U | int_activity_out/write_p0.mem_reg | Implied        | 4 x 32               | RAM32M x 6   | 
+|U0                 | v1_U/ram_reg                      | User Attribute | 64 x 32              | RAM64M x 11  | 
+|U0                 | v2_U/ram_reg                      | User Attribute | 64 x 32              | RAM64M x 11  | 
+|U0                 | spk1_U/ram_reg                    | User Attribute | 64 x 1               | RAM64M x 1   | 
+|U0                 | spk2_U/ram_reg                    | User Attribute | 64 x 1               | RAM64M x 1   | 
+|U0                 | logits_U/ram_reg                  | User Attribute | 8 x 32               | RAM32M x 6   | 
+|U0                 | vo_U/ram_reg                      | User Attribute | 8 x 32               | RAM32M x 6   | 
+|U0                 | enc_mask_U/ram_reg                | User Attribute | 64 x 12              | RAM64M x 4   | 
++-------------------+-----------------------------------+----------------+----------------------+--------------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_0_2_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_1_2_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_2_2_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_1_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_3_2_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_4_2_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_0_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/p_ZZ13snn_accel_iirPKsPiPtS1_S1_E3img_5_2_U/ram_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/control_s_axi_U/int_enc_out/write_p0.mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance U0/gmem_m_axi_U/load_unit_0/buff_rdata/fifo_depth_gt1_gen.fifo_mem_gen.U_ffo_mem/mem_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:51 ; elapsed = 00:00:58 . Memory (MB): peak = 2847.168 ; gain = 943.094 ; free physical = 6668 ; free virtual = 15259
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:58 ; elapsed = 00:01:06 . Memory (MB): peak = 3021.980 ; gain = 1117.906 ; free physical = 4325 ; free virtual = 12930
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:58 ; elapsed = 00:01:06 . Memory (MB): peak = 3021.980 ; gain = 1117.906 ; free physical = 4316 ; free virtual = 12921
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:58 ; elapsed = 00:01:07 . Memory (MB): peak = 3021.980 ; gain = 1117.906 ; free physical = 4120 ; free virtual = 12729
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:58 ; elapsed = 00:01:07 . Memory (MB): peak = 3021.980 ; gain = 1117.906 ; free physical = 4118 ; free virtual = 12725
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:59 ; elapsed = 00:01:07 . Memory (MB): peak = 3025.949 ; gain = 1121.875 ; free physical = 4099 ; free virtual = 12707
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:59 ; elapsed = 00:01:07 . Memory (MB): peak = 3025.949 ; gain = 1121.875 ; free physical = 4085 ; free virtual = 12693
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++--------------+-----------------------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name   | RTL Name                                                                                                        | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++--------------+-----------------------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_58_5_fu_453/zext_ln58_reg_1432_pp0_iter3_reg_reg[5]                       | 3      | 6     | NO           | NO                 | YES               | 6      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_58_5_fu_453/ap_loop_exit_ready_pp0_iter5_reg_reg                          | 5      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_fu_498/icmp_ln93_reg_597_pp0_iter3_reg_reg[0]        | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_fu_498/icmp_ln91_reg_575_pp0_iter4_reg_reg[0]        | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_fu_498/ap_loop_exit_ready_pp0_iter4_reg_reg          | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_fu_498/spk1_addr_reg_627_pp0_iter4_reg_reg[5]        | 3      | 6     | NO           | NO                 | YES               | 6      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_89_8_VITIS_LOOP_91_9_fu_498/icmp_ln91_1_reg_602_pp0_iter4_reg_reg[0]      | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_fu_514/icmp_ln113_reg_536_pp0_iter4_reg_reg[0]   | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_fu_514/ap_loop_exit_ready_pp0_iter4_reg_reg      | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_fu_514/spk2_addr_reg_579_pp0_iter4_reg_reg[5]    | 3      | 6     | NO           | NO                 | YES               | 6      | 0       | 
+|snn_accel_iir | grp_snn_accel_iir_Pipeline_VITIS_LOOP_111_10_VITIS_LOOP_113_11_fu_514/icmp_ln113_1_reg_549_pp0_iter4_reg_reg[0] | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++--------------+-----------------------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+
+Dynamic Shift Register Report:
++------------+-------------+--------+------------+--------+---------+--------+--------+--------+
+|Module Name | RTL Name    | Length | Data Width | SRL16E | SRLC32E | Mux F7 | Mux F8 | Mux F9 | 
++------------+-------------+--------+------------+--------+---------+--------+--------+--------+
+|dsrl        | mem_reg[5]  | 96     | 96         | 96     | 0       | 0      | 0      | 0      | 
+|dsrl__1     | mem_reg[14] | 2      | 2          | 2      | 0       | 0      | 0      | 0      | 
+|dsrl__2     | mem_reg[14] | 1      | 1          | 1      | 0       | 0      | 0      | 0      | 
++------------+-------------+--------+------------+--------+---------+--------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++-----------------------------------------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                                          | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++-----------------------------------------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|snn_accel_iir_snn_accel_iir_Pipeline_VITIS_LOOP_31_1 | (A'*B)'     | 8      | 9      | -      | -      | 16     | 1    | 0    | -    | -    | -     | 0    | 1    | 
++-----------------------------------------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |   346|
+|2     |DSP48E1  |     1|
+|3     |LUT1     |   154|
+|4     |LUT2     |   717|
+|5     |LUT3     |   570|
+|6     |LUT4     |   472|
+|7     |LUT5     |   502|
+|8     |LUT6     |   513|
+|9     |MUXF7    |    33|
+|10    |RAM32M   |    20|
+|11    |RAM32X1D |     8|
+|12    |RAM64M   |    26|
+|13    |RAM64X1D |     2|
+|14    |RAMB18E1 |    22|
+|20    |RAMB36E1 |     1|
+|21    |SRL16E   |    96|
+|22    |FDRE     |  2731|
+|23    |FDSE     |    11|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:59 ; elapsed = 00:01:07 . Memory (MB): peak = 3025.949 ; gain = 1121.875 ; free physical = 4071 ; free virtual = 12679
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:56 ; elapsed = 00:01:04 . Memory (MB): peak = 3025.949 ; gain = 1014.008 ; free physical = 4055 ; free virtual = 12663
+Synthesis Optimization Complete : Time (s): cpu = 00:00:59 ; elapsed = 00:01:08 . Memory (MB): peak = 3025.957 ; gain = 1121.875 ; free physical = 4055 ; free virtual = 12663
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.04 . Memory (MB): peak = 3025.957 ; gain = 0.000 ; free physical = 3988 ; free virtual = 12596
+INFO: [Netlist 29-17] Analyzing 459 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3081.977 ; gain = 0.000 ; free physical = 3874 ; free virtual = 12494
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 56 instances were transformed.
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 20 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 8 instances
+  RAM64M => RAM64M (RAMD64E(x4)): 26 instances
+  RAM64X1D => RAM64X1D (RAMD64E(x2)): 2 instances
+
+Synth Design complete | Checksum: c77ee3f2
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+317 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:01:07 ; elapsed = 00:01:13 . Memory (MB): peak = 3082.012 ; gain = 1368.484 ; free physical = 3796 ; free virtual = 12416
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1850.818; main = 1831.498; forked = 190.996
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3884.648; main = 3081.980; forked = 1037.477
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3105.988 ; gain = 0.000 ; free physical = 3795 ; free virtual = 12415
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.runs/design_1_model_core_0_synth_1/design_1_model_core_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP design_1_model_core_0, cache-ID = f6478f2bd675fffc
+INFO: [Coretcl 2-1174] Renamed 69 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.04 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3105.988 ; gain = 0.000 ; free physical = 3653 ; free virtual = 12281
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_replay/gesture_snn_iir_replay.runs/design_1_model_core_0_synth_1/design_1_model_core_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_model_core_0_utilization_synth.rpt -pb design_1_model_core_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 21:49:32 2026...

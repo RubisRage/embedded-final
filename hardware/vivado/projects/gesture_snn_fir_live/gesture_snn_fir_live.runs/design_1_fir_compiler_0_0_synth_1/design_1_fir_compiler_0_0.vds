@@ -1,0 +1,423 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 24 22:03:57 2026
+# Process ID         : 1678782
+# Current directory  : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.runs/design_1_fir_compiler_0_0_synth_1
+# Command line       : vivado -log design_1_fir_compiler_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_fir_compiler_0_0.tcl
+# Log file           : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.runs/design_1_fir_compiler_0_0_synth_1/design_1_fir_compiler_0_0.vds
+# Journal file       : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.runs/design_1_fir_compiler_0_0_synth_1/vivado.jou
+# Running On         : yoga
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 445 w/ Radeon 840M
+# CPU Frequency      : 3529.277 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 32929 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41519 MB
+# Available Virtual  : 20573 MB
+#-----------------------------------------------------------
+source design_1_fir_compiler_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/snn_accel/build_fir/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip'.
+Command: synth_design -top design_1_fir_compiler_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1678962
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2429.438 ; gain = 525.398 ; free physical = 11916 ; free virtual = 18342
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_fir_compiler_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ip/design_1_fir_compiler_0_0/synth/design_1_fir_compiler_0_0.vhd:72]
+	Parameter C_XDEVICEFAMILY bound to: zynq - type: string 
+	Parameter C_ELABORATION_DIR bound to: ./ - type: string 
+	Parameter C_COMPONENT_NAME bound to: design_1_fir_compiler_0_0 - type: string 
+	Parameter C_COEF_FILE bound to: design_1_fir_compiler_0_0.mif - type: string 
+	Parameter C_COEF_FILE_LINES bound to: 28 - type: integer 
+	Parameter C_DATA_COEFFICIENT_TYPE bound to: 0 - type: integer 
+	Parameter C_FILTER_TYPE bound to: 0 - type: integer 
+	Parameter C_INTERP_RATE bound to: 1 - type: integer 
+	Parameter C_DECIM_RATE bound to: 1 - type: integer 
+	Parameter C_ZERO_PACKING_FACTOR bound to: 1 - type: integer 
+	Parameter C_SYMMETRY bound to: 1 - type: integer 
+	Parameter C_NUM_FILTS bound to: 1 - type: integer 
+	Parameter C_NUM_TAPS bound to: 55 - type: integer 
+	Parameter C_NUM_CHANNELS bound to: 6 - type: integer 
+	Parameter C_CHANNEL_PATTERN bound to: fixed - type: string 
+	Parameter C_ROUND_MODE bound to: 4 - type: integer 
+	Parameter C_COEF_RELOAD bound to: 0 - type: integer 
+	Parameter C_NUM_RELOAD_SLOTS bound to: 1 - type: integer 
+	Parameter C_COL_MODE bound to: 1 - type: integer 
+	Parameter C_COL_PIPE_LEN bound to: 4 - type: integer 
+	Parameter C_COL_CONFIG bound to: 1 - type: string 
+	Parameter C_OPTIMIZATION bound to: 0 - type: integer 
+	Parameter C_DATA_PATH_WIDTHS bound to: 16 - type: string 
+	Parameter C_DATA_IP_PATH_WIDTHS bound to: 16 - type: string 
+	Parameter C_DATA_PX_PATH_WIDTHS bound to: 16 - type: string 
+	Parameter C_DATA_WIDTH bound to: 16 - type: integer 
+	Parameter C_COEF_PATH_WIDTHS bound to: 16 - type: string 
+	Parameter C_COEF_WIDTH bound to: 16 - type: integer 
+	Parameter C_DATA_PATH_SRC bound to: 0 - type: string 
+	Parameter C_COEF_PATH_SRC bound to: 0 - type: string 
+	Parameter C_PX_PATH_SRC bound to: 0 - type: string 
+	Parameter C_DATA_PATH_SIGN bound to: 0 - type: string 
+	Parameter C_COEF_PATH_SIGN bound to: 0 - type: string 
+	Parameter C_ACCUM_PATH_WIDTHS bound to: 32 - type: string 
+	Parameter C_OUTPUT_WIDTH bound to: 17 - type: integer 
+	Parameter C_OUTPUT_PATH_WIDTHS bound to: 17 - type: string 
+	Parameter C_ACCUM_OP_PATH_WIDTHS bound to: 32 - type: string 
+	Parameter C_EXT_MULT_CNFG bound to: none - type: string 
+	Parameter C_DATA_PATH_PSAMP_SRC bound to: 0 - type: string 
+	Parameter C_OP_PATH_PSAMP_SRC bound to: 0 - type: string 
+	Parameter C_NUM_MADDS bound to: 1 - type: integer 
+	Parameter C_OPT_MADDS bound to: none - type: string 
+	Parameter C_OVERSAMPLING_RATE bound to: 28 - type: integer 
+	Parameter C_INPUT_RATE bound to: 16666 - type: integer 
+	Parameter C_OUTPUT_RATE bound to: 16666 - type: integer 
+	Parameter C_DATA_MEMTYPE bound to: 1 - type: integer 
+	Parameter C_COEF_MEMTYPE bound to: 2 - type: integer 
+	Parameter C_IPBUFF_MEMTYPE bound to: 0 - type: integer 
+	Parameter C_OPBUFF_MEMTYPE bound to: 0 - type: integer 
+	Parameter C_DATAPATH_MEMTYPE bound to: 0 - type: integer 
+	Parameter C_MEM_ARRANGEMENT bound to: 1 - type: integer 
+	Parameter C_DATA_MEM_PACKING bound to: 1 - type: integer 
+	Parameter C_COEF_MEM_PACKING bound to: 0 - type: integer 
+	Parameter C_FILTS_PACKED bound to: 0 - type: integer 
+	Parameter C_LATENCY bound to: 37 - type: integer 
+	Parameter C_HAS_ARESETn bound to: 2 - type: integer 
+	Parameter C_HAS_ACLKEN bound to: 0 - type: integer 
+	Parameter C_DATA_HAS_TLAST bound to: 0 - type: integer 
+	Parameter C_S_DATA_HAS_FIFO bound to: 1 - type: integer 
+	Parameter C_S_DATA_HAS_TUSER bound to: 0 - type: integer 
+	Parameter C_S_DATA_TDATA_WIDTH bound to: 16 - type: integer 
+	Parameter C_S_DATA_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_M_DATA_HAS_TREADY bound to: 1 - type: integer 
+	Parameter C_M_DATA_HAS_TUSER bound to: 0 - type: integer 
+	Parameter C_M_DATA_TDATA_WIDTH bound to: 24 - type: integer 
+	Parameter C_M_DATA_TUSER_WIDTH bound to: 1 - type: integer 
+	Parameter C_HAS_CONFIG_CHANNEL bound to: 0 - type: integer 
+	Parameter C_CONFIG_SYNC_MODE bound to: 0 - type: integer 
+	Parameter C_CONFIG_PACKET_SIZE bound to: 0 - type: integer 
+	Parameter C_CONFIG_TDATA_WIDTH bound to: 1 - type: integer 
+	Parameter C_RELOAD_TDATA_WIDTH bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'fir_compiler_v7_2_27' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ipshared/7627/hdl/fir_compiler_v7_2_vh_rfs.vhd:75049' bound to instance 'U0' of component 'fir_compiler_v7_2_27' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ip/design_1_fir_compiler_0_0/synth/design_1_fir_compiler_0_0.vhd:217]
+INFO: [Synth 8-256] done synthesizing module 'design_1_fir_compiler_0_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ip/design_1_fir_compiler_0_0/synth/design_1_fir_compiler_0_0.vhd:72]
+INFO: [Synth 8-7129] Port SCLR in module fir_compiler_v7_2_27_delay__parameterized15 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR_ALT in module fir_compiler_v7_2_27_delay__parameterized15 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR in module fir_compiler_v7_2_27_delay__parameterized14 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR_ALT in module fir_compiler_v7_2_27_delay__parameterized14 is either unconnected or has no load
+INFO: [Synth 8-7129] Port WE in module fir_compiler_v7_2_27_delay__parameterized13 is either unconnected or has no load
+INFO: [Synth 8-7129] Port CE in module fir_compiler_v7_2_27_delay__parameterized13 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR in module fir_compiler_v7_2_27_delay__parameterized13 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR_ALT in module fir_compiler_v7_2_27_delay__parameterized13 is either unconnected or has no load
+INFO: [Synth 8-7129] Port CLK in module fir_compiler_v7_2_27_delay__parameterized13 is either unconnected or has no load
+INFO: [Synth 8-7129] Port PAT_DET_IM in module calc is either unconnected or has no load
+INFO: [Synth 8-7129] Port PAT_DET_B_IM in module calc is either unconnected or has no load
+INFO: [Synth 8-7129] Port PRE_ADDSUB in module calc is either unconnected or has no load
+INFO: [Synth 8-7129] Port CED in module calc is either unconnected or has no load
+INFO: [Synth 8-7129] Port WE in module fir_compiler_v7_2_27_delay__parameterized12 is either unconnected or has no load
+INFO: [Synth 8-7129] Port CE in module fir_compiler_v7_2_27_delay__parameterized12 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR in module fir_compiler_v7_2_27_delay__parameterized12 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR_ALT in module fir_compiler_v7_2_27_delay__parameterized12 is either unconnected or has no load
+INFO: [Synth 8-7129] Port CLK in module fir_compiler_v7_2_27_delay__parameterized12 is either unconnected or has no load
+INFO: [Synth 8-7129] Port WE in module fir_compiler_v7_2_27_delay__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port CE in module fir_compiler_v7_2_27_delay__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR in module fir_compiler_v7_2_27_delay__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port SCLR_ALT in module fir_compiler_v7_2_27_delay__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port CLK in module fir_compiler_v7_2_27_delay__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][115] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][114] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][113] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][112] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][111] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][110] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][109] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][108] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][107] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][106] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][105] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][104] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][103] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][102] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][101] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][100] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][99] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][98] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][97] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][96] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][95] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][94] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][93] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][92] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][91] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][90] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][89] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][88] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][87] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][86] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][85] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][84] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][83] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][82] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][81] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][80] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][79] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][78] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][77] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][76] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][75] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][74] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][73] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][72] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][71] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][70] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][69] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][68] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][67] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][66] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][65] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][64] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][63] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][62] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][61] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][60] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][59] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][58] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][57] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][56] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][55] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][54] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][53] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][52] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][51] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][50] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][49] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[fab][48] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][115] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][114] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][113] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][112] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][111] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][110] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][109] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][108] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Synth 8-7129] Port POUT[casc][107] in module addsub_mult_accum is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2666.945 ; gain = 762.906 ; free physical = 14945 ; free virtual = 21377
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2666.945 ; gain = 762.906 ; free physical = 14944 ; free virtual = 21378
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 2666.945 ; gain = 762.906 ; free physical = 14944 ; free virtual = 21378
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2669.914 ; gain = 0.000 ; free physical = 14955 ; free virtual = 21396
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ip/design_1_fir_compiler_0_0/design_1_fir_compiler_0_0_ooc.xdc] for cell 'U0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ip/design_1_fir_compiler_0_0/design_1_fir_compiler_0_0_ooc.xdc] for cell 'U0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ip/design_1_fir_compiler_0_0/constraints/fir_compiler_v7_2.xdc] for cell 'U0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.gen/sources_1/bd/design_1/ip/design_1_fir_compiler_0_0/constraints/fir_compiler_v7_2.xdc] for cell 'U0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.runs/design_1_fir_compiler_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.runs/design_1_fir_compiler_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2717.566 ; gain = 0.000 ; free physical = 16781 ; free virtual = 23217
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2717.602 ; gain = 0.000 ; free physical = 16781 ; free virtual = 23217
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2717.602 ; gain = 813.562 ; free physical = 16841 ; free virtual = 23278
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2725.570 ; gain = 821.531 ; free physical = 16843 ; free virtual = 23280
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2725.570 ; gain = 821.531 ; free physical = 16843 ; free virtual = 23280
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3971] The signal "dpt_mem:/gen_bram.gen_write_first.gen_double_reg.ram_reg" was recognized as a true dual port RAM template.
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2725.570 ; gain = 821.531 ; free physical = 16846 ; free virtual = 23284
+---------------------------------------------------------------------------------
+INFO: [Synth 8-223] decloning instance 'U0/i_synth/g_single_rate.i_single_rate/g_semi_parallel_and_smac.g_cntrl_signals[0].i_delay' (fir_compiler_v7_2_27_delay__parameterized5) to 'U0/i_synth/g_single_rate.i_single_rate/g_semi_parallel_and_smac.g_cntrl_signals[1].i_delay'
+INFO: [Synth 8-223] decloning instance 'U0/i_synth/g_single_rate.i_single_rate/g_semi_parallel_and_smac.g_cntrl_signals[4].i_delay' (fir_compiler_v7_2_27_delay__parameterized7) to 'U0/i_synth/g_single_rate.i_single_rate/g_semi_parallel_and_smac.g_cntrl_signals[5].i_delay'
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3971] The signal "U0/i_synth/g_single_rate.i_single_rate/g_semi_parallel_and_smac.g_paths[0].g_mem_array[0].i_mem/g_packed.g_true_dual_port.i_mem/gen_bram.gen_write_first.gen_double_reg.ram_reg" was recognized as a true dual port RAM template.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2733.578 ; gain = 829.539 ; free physical = 16806 ; free virtual = 23244
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2756.578 ; gain = 852.539 ; free physical = 16822 ; free virtual = 23260
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2757.578 ; gain = 853.539 ; free physical = 16822 ; free virtual = 23260
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 2786.625 ; gain = 882.586 ; free physical = 16800 ; free virtual = 23238
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2974.438 ; gain = 1070.398 ; free physical = 16634 ; free virtual = 23072
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2974.438 ; gain = 1070.398 ; free physical = 16634 ; free virtual = 23072
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2974.438 ; gain = 1070.398 ; free physical = 16630 ; free virtual = 23068
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2974.438 ; gain = 1070.398 ; free physical = 16630 ; free virtual = 23068
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2977.406 ; gain = 1073.367 ; free physical = 16630 ; free virtual = 23068
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2977.406 ; gain = 1073.367 ; free physical = 16630 ; free virtual = 23068
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|calc        | Dynamic     | -      | -      | -      | -      | 48     | -    | -    | -    | -    | 1     | 1    | 1    | 
++------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |     6|
+|2     |DSP48E1  |     1|
+|3     |LUT1     |     3|
+|4     |LUT2     |    22|
+|5     |LUT3     |    15|
+|6     |LUT4     |     9|
+|7     |LUT5     |    26|
+|8     |LUT6     |    10|
+|9     |RAMB18E1 |     1|
+|10    |SRL16E   |    75|
+|11    |FDRE     |   196|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:25 ; elapsed = 00:00:25 . Memory (MB): peak = 2977.406 ; gain = 1073.367 ; free physical = 16630 ; free virtual = 23068
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:23 ; elapsed = 00:00:24 . Memory (MB): peak = 2977.406 ; gain = 1022.711 ; free physical = 16623 ; free virtual = 23061
+Synthesis Optimization Complete : Time (s): cpu = 00:00:25 ; elapsed = 00:00:26 . Memory (MB): peak = 2977.414 ; gain = 1073.367 ; free physical = 16623 ; free virtual = 23061
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2977.414 ; gain = 0.000 ; free physical = 16623 ; free virtual = 23061
+INFO: [Netlist 29-17] Analyzing 8 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3033.434 ; gain = 0.000 ; free physical = 16765 ; free virtual = 23203
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: b62f5143
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+129 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:30 ; elapsed = 00:00:28 . Memory (MB): peak = 3033.469 ; gain = 1321.039 ; free physical = 16765 ; free virtual = 23204
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1905.120; main = 1905.120; forked = 228.532
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3771.059; main = 3033.438; forked = 1037.477
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3057.445 ; gain = 0.000 ; free physical = 16769 ; free virtual = 23208
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.runs/design_1_fir_compiler_0_0_synth_1/design_1_fir_compiler_0_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP design_1_fir_compiler_0_0, cache-ID = 9f94a8679f384043
+INFO: [Coretcl 2-1174] Renamed 27 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3057.445 ; gain = 0.000 ; free physical = 16770 ; free virtual = 23210
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_fir_live/gesture_snn_fir_live.runs/design_1_fir_compiler_0_0_synth_1/design_1_fir_compiler_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_fir_compiler_0_0_utilization_synth.rpt -pb design_1_fir_compiler_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 22:04:31 2026...

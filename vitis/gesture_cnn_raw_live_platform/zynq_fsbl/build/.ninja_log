@@ -1,0 +1,16 @@
+# ninja log v5
+1	29	0	CMakeFiles/print_build_info	dc5e0a98ba681aef
+1	29	0	/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/vitis/gesture_cnn_raw_live_platform/zynq_fsbl/build/CMakeFiles/print_build_info	dc5e0a98ba681aef
+29	144	1798143712650556511	CMakeFiles/fsbl.elf.dir/fsbl_handoff.S.obj	a910830549bc7c52
+39	152	1798143712659316145	CMakeFiles/fsbl.elf.dir/rsa.c.obj	7f2bf44c5488baa8
+30	196	1798143712703316040	CMakeFiles/fsbl.elf.dir/fsbl_hooks.c.obj	2cd0190348b4a54
+35	211	1798143712720874746	CMakeFiles/fsbl.elf.dir/pcap.c.obj	4852e9016b5d39ea
+30	221	1798143712728315981	CMakeFiles/fsbl.elf.dir/main.c.obj	f99bae69b9b44fd3
+34	222	1798143712731315973	CMakeFiles/fsbl.elf.dir/nand.c.obj	929630bdcedf8d44
+34	222	1798143712731315973	CMakeFiles/fsbl.elf.dir/md5.c.obj	463a7acfe0b7a7d2
+30	223	1798143712731315973	CMakeFiles/fsbl.elf.dir/image_mover.c.obj	da961bdde5d0ea91
+41	223	1798143712730315976	CMakeFiles/fsbl.elf.dir/sd.c.obj	b2f5c5ce78a5abb3
+35	224	1798143712732315971	CMakeFiles/fsbl.elf.dir/nor.c.obj	e5fcd1c552c6b478
+36	229	1798143712738315957	CMakeFiles/fsbl.elf.dir/qspi.c.obj	986497abfee1cd27
+42	237	1798143712746315938	CMakeFiles/fsbl.elf.dir/ps7_init.c.obj	6326d8bacf4837e8
+237	333	1798143712816709437	fsbl.elf	c8f373a0726bd233

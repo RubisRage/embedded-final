@@ -1,0 +1,31 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 24 22:09:03 2026
+# Process ID         : 1744892
+# Current directory  : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.runs/design_1_ring1_bram_0_synth_1
+# Command line       : vivado -log design_1_ring1_bram_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_ring1_bram_0.tcl
+# Log file           : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.runs/design_1_ring1_bram_0_synth_1/design_1_ring1_bram_0.vds
+# Journal file       : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.runs/design_1_ring1_bram_0_synth_1/vivado.jou
+# Running On         : yoga
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 445 w/ Radeon 840M
+# CPU Frequency      : 3234.346 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 32929 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41519 MB
+# Available Virtual  : 22602 MB
+#-----------------------------------------------------------
+source design_1_ring1_bram_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/snn_accel/build_iir/hls/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/iir_filter/build_syn/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip'.
+INFO: [IP_Flow 19-4838] Using cached IP synthesis design for IP design_1_ring1_bram_0, cache-ID = 6178140424b8da5a.
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 22:09:13 2026...

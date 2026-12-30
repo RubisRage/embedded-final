@@ -1,0 +1,637 @@
+
+*** Running vivado
+    with args -log design_1_u_pl_0.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_u_pl_0.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 24 22:09:04 2026
+# Process ID         : 1745196
+# Current directory  : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.runs/design_1_u_pl_0_synth_1
+# Command line       : vivado -log design_1_u_pl_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_u_pl_0.tcl
+# Log file           : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.runs/design_1_u_pl_0_synth_1/design_1_u_pl_0.vds
+# Journal file       : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.runs/design_1_u_pl_0_synth_1/vivado.jou
+# Running On         : yoga
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 445 w/ Radeon 840M
+# CPU Frequency      : 3115.142 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 32929 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41519 MB
+# Available Virtual  : 22320 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Dec 24 22:09:04 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_u_pl_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/snn_accel/build_iir/hls/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/iir_filter/build_syn/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip'.
+Command: synth_design -top design_1_u_pl_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1745906
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 2419.562 ; gain = 518.398 ; free physical = 11721 ; free virtual = 18689
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_u_pl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/synth/design_1_u_pl_0.vhd:119]
+	Parameter MODEL_ID bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'gesture_pl_iir_live' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_variants.vhd:655' bound to instance 'U0' of component 'gesture_pl_iir_live' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/synth/design_1_u_pl_0.vhd:246]
+INFO: [Synth 8-638] synthesizing module 'gesture_pl_iir_live' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_variants.vhd:752]
+INFO: [Synth 8-638] synthesizing module 'gesture_pl_core' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_pl_core.vhd:101]
+INFO: [Synth 8-638] synthesizing module 'gesture_axi_ctrl' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_axi_ctrl.vhd:60]
+INFO: [Synth 8-256] done synthesizing module 'gesture_axi_ctrl' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_axi_ctrl.vhd:60]
+INFO: [Synth 8-638] synthesizing module 'gesture_live_source' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_live_source.vhd:55]
+INFO: [Synth 8-638] synthesizing module 'imu_controller' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/imu_ctrl.vhd:76]
+INFO: [Synth 8-256] done synthesizing module 'imu_controller' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/imu_ctrl.vhd:76]
+INFO: [Synth 8-638] synthesizing module 'spi_master' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/spi_master.vhd:30]
+INFO: [Synth 8-256] done synthesizing module 'spi_master' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/spi_master.vhd:30]
+	Parameter FIFO_MEMORY_TYPE bound to: block - type: string 
+	Parameter FIFO_WRITE_DEPTH bound to: 64 - type: integer 
+	Parameter CASCADE_HEIGHT bound to: 0 - type: integer 
+	Parameter RELATED_CLOCKS bound to: 0 - type: integer 
+	Parameter WRITE_DATA_WIDTH bound to: 128 - type: integer 
+	Parameter READ_MODE bound to: fwft - type: string 
+	Parameter FIFO_READ_LATENCY bound to: 0 - type: integer 
+	Parameter FULL_RESET_VALUE bound to: 0 - type: integer 
+	Parameter USE_ADV_FEATURES bound to: 0000 - type: string 
+	Parameter READ_DATA_WIDTH bound to: 128 - type: integer 
+	Parameter CDC_SYNC_STAGES bound to: 2 - type: integer 
+	Parameter WR_DATA_COUNT_WIDTH bound to: 1 - type: integer 
+	Parameter PROG_FULL_THRESH bound to: 4 - type: integer 
+	Parameter RD_DATA_COUNT_WIDTH bound to: 1 - type: integer 
+	Parameter PROG_EMPTY_THRESH bound to: 4 - type: integer 
+	Parameter DOUT_RESET_VALUE bound to: 0 - type: string 
+	Parameter ECC_MODE bound to: no_ecc - type: string 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter EN_SIM_ASSERT_ERR bound to: warning - type: string 
+	Parameter WAKEUP_TIME bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_fifo_async' declared at '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2173' bound to instance 'u_fifo' of component 'xpm_fifo_async' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_live_source.vhd:339]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_async' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2173]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_base' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_vec' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1905]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_vec' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1905]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized0' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized0' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_vec__parameterized0' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1905]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_vec__parameterized0' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1905]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_gray__parameterized1' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_gray__parameterized1' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:283]
+INFO: [Synth 8-226] default block is never used [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1220]
+INFO: [Synth 8-226] default block is never used [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1287]
+INFO: [Synth 8-226] default block is never used [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1309]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_reg_bit' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1927]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_reg_bit' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1927]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_fifo_rst' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1639]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_sync_rst' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_sync_rst' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1059]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_rst' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1639]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized0' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized0' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized1' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized1' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6157] synthesizing module 'xpm_counter_updn__parameterized2' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_counter_updn__parameterized2' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1879]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_base' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_fifo_async' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:2173]
+INFO: [Synth 8-256] done synthesizing module 'gesture_live_source' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_live_source.vhd:55]
+INFO: [Synth 8-638] synthesizing module 'gesture_iir_filter' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_iir_filter.vhd:59]
+INFO: [Synth 8-226] default block is never used [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_iir_filter.vhd:180]
+INFO: [Synth 8-256] done synthesizing module 'gesture_iir_filter' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_iir_filter.vhd:59]
+INFO: [Synth 8-638] synthesizing module 'gesture_ring_writer' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_ring_writer.vhd:26]
+INFO: [Synth 8-226] default block is never used [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_ring_writer.vhd:70]
+INFO: [Synth 8-256] done synthesizing module 'gesture_ring_writer' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_ring_writer.vhd:26]
+INFO: [Synth 8-256] done synthesizing module 'gesture_pl_core' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_pl_core.vhd:101]
+INFO: [Synth 8-256] done synthesizing module 'gesture_pl_iir_live' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_variants.vhd:752]
+INFO: [Synth 8-256] done synthesizing module 'design_1_u_pl_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/synth/design_1_u_pl_0.vhd:119]
+WARNING: [Synth 8-6014] Unused sequential element gen_rd_b.gen_doutb_pipe.enb_pipe_reg[0] was removed.  [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:3102]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element dest_out_bin_ff_reg was removed.  [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:417]
+WARNING: [Synth 8-6014] Unused sequential element gen_fwft.empty_fwft_fb_reg was removed.  [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/hdl/xpm_fifo.sv:1404]
+WARNING: [Synth 8-6014] Unused sequential element debug_mode_r_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_iir_filter.vhd:140]
+WARNING: [Synth 8-6014] Unused sequential element total_beats_r_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_iir_filter.vhd:141]
+WARNING: [Synth 8-6014] Unused sequential element reject_count_r_reg was removed.  [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_pl_core.vhd:557]
+INFO: [Synth 8-7129] Port iir_ap_ready in module gesture_iir_filter is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tkeep[1] in module gesture_iir_filter is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tkeep[0] in module gesture_iir_filter is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tstrb[1] in module gesture_iir_filter is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tstrb[0] in module gesture_iir_filter is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tlast[0] in module gesture_iir_filter is either unconnected or has no load
+INFO: [Synth 8-7129] Port sleep in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port rsta in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port regcea in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port injectsbiterra in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port injectdbiterra in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[127] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[126] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[125] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[124] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[123] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[122] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[121] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[120] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[119] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[118] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[117] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[116] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[115] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[114] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[113] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[112] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[111] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[110] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[109] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[108] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[107] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[106] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[105] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[104] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[103] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[102] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[101] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[100] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[99] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[98] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[97] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[96] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[95] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[94] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[93] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[92] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[91] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[90] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[89] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[88] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[87] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[86] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[85] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[84] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[83] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[82] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[81] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[80] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[79] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[78] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[77] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[76] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[75] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[74] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[73] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[72] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[71] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[70] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[69] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[68] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[67] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[66] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[65] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[64] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[63] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[62] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[61] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[60] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[59] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[58] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[57] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[56] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[55] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[54] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[53] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[52] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[51] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[50] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[49] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[48] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[47] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[46] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[45] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[44] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[43] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[42] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[41] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[40] in module xpm_memory_base is either unconnected or has no load
+INFO: [Synth 8-7129] Port dinb[39] in module xpm_memory_base is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:08 ; elapsed = 00:00:08 . Memory (MB): peak = 2540.500 ; gain = 639.336 ; free physical = 11197 ; free virtual = 18168
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2546.438 ; gain = 645.273 ; free physical = 11189 ; free virtual = 18160
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:08 ; elapsed = 00:00:09 . Memory (MB): peak = 2546.438 ; gain = 645.273 ; free physical = 11189 ; free virtual = 18160
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2546.438 ; gain = 0.000 ; free physical = 11174 ; free virtual = 18144
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_gray.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_u_pl_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_u_pl_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_fifo/tcl/xpm_fifo_rst.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_u_pl_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_u_pl_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 7 XPM XDC files have been applied to the design.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2659.902 ; gain = 0.000 ; free physical = 10741 ; free virtual = 17721
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2659.938 ; gain = 0.000 ; free physical = 10725 ; free virtual = 17705
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2659.938 ; gain = 758.773 ; free physical = 11617 ; free virtual = 18677
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2667.906 ; gain = 766.742 ; free physical = 11616 ; free virtual = 18676
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2667.906 ; gain = 766.742 ; free physical = 11615 ; free virtual = 18676
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'imu_controller'
+INFO: [Synth 8-802] inferred FSM for state register 'current_state_reg' in module 'spi_master'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_rst_ic.curr_wrst_state_reg' in module 'xpm_fifo_rst'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_rst_ic.curr_rrst_state_reg' in module 'xpm_fifo_rst'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_fwft.curr_fwft_state_reg' in module 'xpm_fifo_base'
+INFO: [Synth 8-802] inferred FSM for state register 'poll_state_reg' in module 'gesture_live_source'
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'gesture_iir_filter'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 s_reset |           0000000000000000000001 |                            00000
+             s_who_issue |           0000000000000000000010 |                            00010
+          s_who_wait_low |           0000000000000000000100 |                            00011
+         s_who_wait_data |           0000000000000000001000 |                            00100
+         s_who_wait_high |           0000000000000000010000 |                            00101
+             s_who_check |           0000000000000000100000 |                            00110
+            s_cfg1_issue |           0000000000000001000000 |                            00111
+         s_cfg1_wait_low |           0000000000000010000000 |                            01000
+        s_cfg1_wait_high |           0000000000000100000000 |                            01001
+            s_cfg2_issue |           0000000000001000000000 |                            01010
+         s_cfg2_wait_low |           0000000000010000000000 |                            01011
+        s_cfg2_wait_high |           0000000000100000000000 |                            01100
+            s_cfg3_issue |           0000000001000000000000 |                            01101
+         s_cfg3_wait_low |           0000000010000000000000 |                            01110
+        s_cfg3_wait_high |           0000000100000000000000 |                            01111
+              s_cfg_done |           0000001000000000000000 |                            10000
+               s_op_idle |           0000010000000000000000 |                            10001
+              s_op_issue |           0000100000000000000000 |                            10010
+           s_op_wait_low |           0001000000000000000000 |                            10011
+          s_op_wait_high |           0010000000000000000000 |                            10100
+               s_op_done |           0100000000000000000000 |                            10101
+                 s_error |           1000000000000000000000 |                            00001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'one-hot' in module 'imu_controller'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    idle |                              000 |                              000
+                   start |                              001 |                              001
+                 bit_low |                              010 |                              010
+                bit_high |                              011 |                              011
+                byte_end |                              100 |                              100
+                  finish |                              101 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'current_state_reg' using encoding 'sequential' in module 'spi_master'
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5552] Implemented safe state 'default_state' for state register 'gen_rst_ic.curr_wrst_state_reg' in module 'xpm_fifo_rst'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+               WRST_IDLE |                            00001 |                              000
+                 WRST_IN |                            00010 |                              010
+                WRST_OUT |                            00100 |                              111
+               WRST_EXIT |                            01000 |                              110
+            WRST_GO2IDLE |                            10000 |                              100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_rst_ic.curr_wrst_state_reg' using encoding 'one-hot' in module 'xpm_fifo_rst'
+WARNING: [Synth 8-13336] FSM with state register gen_rst_ic.curr_rrst_state_reg in module xpm_fifo_rst has fsm_safe_state = default_state attribute, but default safe state cannot be implemented as the default specified in the RTL is being ignored. Consider using reset_state/auto_safe_state/power_on_state options instead
+INFO: [Synth 8-5552] Implemented safe state 'default_state' for state register 'gen_rst_ic.curr_rrst_state_reg' in module 'xpm_fifo_rst'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+*
+               RRST_IDLE |                               00 |                               00
+                 RRST_IN |                               01 |                               10
+                RRST_OUT |                               10 |                               11
+               RRST_EXIT |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_rst_ic.curr_rrst_state_reg' using encoding 'sequential' in module 'xpm_fifo_rst'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 invalid |                               00 |                               00
+            stage1_valid |                               01 |                               10
+       both_stages_valid |                               10 |                               11
+            stage2_valid |                               11 |                               01
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_fwft.curr_fwft_state_reg' using encoding 'sequential' in module 'xpm_fifo_base'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  p_idle |                               00 |                               00
+             p_wait_done |                               01 |                               01
+              p_wait_low |                               10 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'poll_state_reg' using encoding 'sequential' in module 'gesture_live_source'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+              s_ip_reset |                               00 |                               00
+                  s_idle |                               01 |                               01
+                   s_run |                               10 |                               10
+                   s_out |                               11 |                               11
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'gesture_iir_filter'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:18 ; elapsed = 00:00:19 . Memory (MB): peak = 2667.906 ; gain = 766.742 ; free physical = 11341 ; free virtual = 18340
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   32 Bit       Adders := 6     
+	   2 Input   15 Bit       Adders := 2     
+	   2 Input    8 Bit       Adders := 2     
+	   4 Input    7 Bit       Adders := 2     
+	   2 Input    7 Bit       Adders := 2     
+	   4 Input    6 Bit       Adders := 3     
+	   2 Input    5 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 3     
+	   2 Input    3 Bit       Adders := 3     
+	   4 Input    2 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 2     
++---XORs : 
+	   2 Input     32 Bit         XORs := 1     
+	   2 Input      7 Bit         XORs := 2     
+	   2 Input      6 Bit         XORs := 2     
+	   2 Input      1 Bit         XORs := 55    
++---Registers : 
+	              128 Bit    Registers := 7     
+	               96 Bit    Registers := 2     
+	               32 Bit    Registers := 16    
+	                8 Bit    Registers := 10    
+	                7 Bit    Registers := 14    
+	                6 Bit    Registers := 11    
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 3     
+	                3 Bit    Registers := 4     
+	                2 Bit    Registers := 7     
+	                1 Bit    Registers := 86    
++---RAMs : 
+	               8K Bit	(64 X 128 bit)          RAMs := 1     
++---Muxes : 
+	   2 Input  128 Bit        Muxes := 1     
+	   2 Input   96 Bit        Muxes := 6     
+	   4 Input   96 Bit        Muxes := 2     
+	   2 Input   32 Bit        Muxes := 17    
+	   9 Input   32 Bit        Muxes := 4     
+	  22 Input   32 Bit        Muxes := 1     
+	   3 Input   32 Bit        Muxes := 1     
+	   4 Input   32 Bit        Muxes := 3     
+	  22 Input   22 Bit        Muxes := 1     
+	   2 Input   22 Bit        Muxes := 12    
+	   2 Input   16 Bit        Muxes := 1     
+	  22 Input    8 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 3     
+	   6 Input    8 Bit        Muxes := 3     
+	  22 Input    7 Bit        Muxes := 1     
+	   6 Input    5 Bit        Muxes := 1     
+	   2 Input    5 Bit        Muxes := 9     
+	   2 Input    4 Bit        Muxes := 4     
+	   2 Input    3 Bit        Muxes := 3     
+	   6 Input    3 Bit        Muxes := 2     
+	   3 Input    3 Bit        Muxes := 1     
+	   4 Input    3 Bit        Muxes := 2     
+	   5 Input    2 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 34    
+	   4 Input    2 Bit        Muxes := 8     
+	   6 Input    2 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 76    
+	   9 Input    1 Bit        Muxes := 6     
+	  22 Input    1 Bit        Muxes := 14    
+	   6 Input    1 Bit        Muxes := 16    
+	   5 Input    1 Bit        Muxes := 3     
+	   4 Input    1 Bit        Muxes := 24    
+	   3 Input    1 Bit        Muxes := 10    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:26 ; elapsed = 00:00:27 . Memory (MB): peak = 2667.906 ; gain = 766.742 ; free physical = 11806 ; free virtual = 18808
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Preliminary Mapping Report (see note below)
++----------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                                                                                                     | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|\U0/u_core /\g_src_live.u_live /u_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 64 x 128(NO_CHANGE)    | W |   | 64 x 128(NO_CHANGE)    |   | R | Port A and B     | 0      | 2      | 
++----------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+Note: The table above is a preliminary report that shows the Block RAMs at the current stage of the synthesis flow. Some Block RAMs may be reimplemented as non Block RAM primitives later in the synthesis flow. Multiple instantiated Block RAMs are reported only once. 
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:31 ; elapsed = 00:00:33 . Memory (MB): peak = 2735.906 ; gain = 834.742 ; free physical = 10961 ; free virtual = 17965
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+INFO: [Synth 8-5775] Found 'rw_addr_collision' attribute set to 'no' on SDP RAM gen_wr_a.gen_word_narrow.mem_reg. Setting write mode to NO_CHANGE 
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:32 ; elapsed = 00:00:33 . Memory (MB): peak = 2738.906 ; gain = 837.742 ; free physical = 10926 ; free virtual = 17930
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Block RAM: Final Mapping Report
++----------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|Module Name                                                                                                     | RTL Object                       | PORT A (Depth x Width) | W | R | PORT B (Depth x Width) | W | R | Ports driving FF | RAMB18 | RAMB36 | 
++----------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+|\U0/u_core /\g_src_live.u_live /u_fifo/\gnuram_async_fifo.xpm_fifo_base_inst /\gen_sdpram.xpm_memory_base_inst  | gen_wr_a.gen_word_narrow.mem_reg | 64 x 128(NO_CHANGE)    | W |   | 64 x 128(NO_CHANGE)    |   | R | Port A and B     | 0      | 2      | 
++----------------------------------------------------------------------------------------------------------------+----------------------------------+------------------------+---+---+------------------------+---+---+------------------+--------+--------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:32 ; elapsed = 00:00:34 . Memory (MB): peak = 2767.953 ; gain = 866.789 ; free physical = 10750 ; free virtual = 17754
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2951.766 ; gain = 1050.602 ; free physical = 11543 ; free virtual = 18544
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2951.766 ; gain = 1050.602 ; free physical = 11543 ; free virtual = 18545
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2951.766 ; gain = 1050.602 ; free physical = 11511 ; free virtual = 18513
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2951.766 ; gain = 1050.602 ; free physical = 11511 ; free virtual = 18513
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2954.734 ; gain = 1053.570 ; free physical = 11512 ; free virtual = 18513
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2954.734 ; gain = 1053.570 ; free physical = 11512 ; free virtual = 18513
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |   123|
+|2     |LUT1     |    40|
+|3     |LUT2     |   247|
+|4     |LUT3     |    89|
+|5     |LUT4     |   329|
+|6     |LUT5     |   285|
+|7     |LUT6     |   400|
+|8     |MUXF7    |    26|
+|9     |RAMB36E1 |     2|
+|10    |FDCE     |   447|
+|11    |FDPE     |     1|
+|12    |FDRE     |  1501|
+|13    |FDSE     |     7|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2954.734 ; gain = 1053.570 ; free physical = 11512 ; free virtual = 18513
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 1 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:35 ; elapsed = 00:00:36 . Memory (MB): peak = 2954.734 ; gain = 940.070 ; free physical = 11496 ; free virtual = 18498
+Synthesis Optimization Complete : Time (s): cpu = 00:00:37 ; elapsed = 00:00:38 . Memory (MB): peak = 2954.742 ; gain = 1053.570 ; free physical = 11496 ; free virtual = 18498
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:03 ; elapsed = 00:00:00.02 . Memory (MB): peak = 2954.742 ; gain = 0.000 ; free physical = 11630 ; free virtual = 18631
+INFO: [Netlist 29-17] Analyzing 151 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 3010.762 ; gain = 0.000 ; free physical = 11446 ; free virtual = 18448
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: fee9aad5
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+211 Infos, 9 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:46 ; elapsed = 00:00:45 . Memory (MB): peak = 3010.797 ; gain = 1297.273 ; free physical = 11449 ; free virtual = 18450
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1769.875; main = 1769.875; forked = 186.643
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3705.387; main = 3010.766; forked = 1037.477
+INFO: [Coretcl 2-1174] Renamed 28 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3034.773 ; gain = 0.000 ; free physical = 11449 ; free virtual = 18450
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_iir_live/gesture_snn_iir_live.runs/design_1_u_pl_0_synth_1/design_1_u_pl_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_u_pl_0_utilization_synth.rpt -pb design_1_u_pl_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 22:09:59 2026...

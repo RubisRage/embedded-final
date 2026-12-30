@@ -1,0 +1,358 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 24 21:36:16 2026
+# Process ID         : 1177351
+# Current directory  : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_raw_replay/gesture_snn_raw_replay.runs/design_1_u_pl_0_synth_1
+# Command line       : vivado -log design_1_u_pl_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_u_pl_0.tcl
+# Log file           : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_raw_replay/gesture_snn_raw_replay.runs/design_1_u_pl_0_synth_1/design_1_u_pl_0.vds
+# Journal file       : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_raw_replay/gesture_snn_raw_replay.runs/design_1_u_pl_0_synth_1/vivado.jou
+# Running On         : yoga
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 445 w/ Radeon 840M
+# CPU Frequency      : 3937.563 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 32929 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41519 MB
+# Available Virtual  : 26086 MB
+#-----------------------------------------------------------
+source design_1_u_pl_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/snn_accel/build_raw/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip'.
+Command: synth_design -top design_1_u_pl_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1177528
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2420.074 ; gain = 516.062 ; free physical = 14763 ; free virtual = 22455
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_u_pl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_raw_replay/gesture_snn_raw_replay.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/synth/design_1_u_pl_0.vhd:86]
+	Parameter MODEL_ID bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'gesture_pl_raw_replay' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_variants.vhd:175' bound to instance 'U0' of component 'gesture_pl_raw_replay' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_raw_replay/gesture_snn_raw_replay.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/synth/design_1_u_pl_0.vhd:161]
+INFO: [Synth 8-638] synthesizing module 'gesture_pl_raw_replay' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_variants.vhd:239]
+INFO: [Synth 8-638] synthesizing module 'gesture_pl_core' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_pl_core.vhd:101]
+INFO: [Synth 8-638] synthesizing module 'gesture_axi_ctrl' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_axi_ctrl.vhd:60]
+INFO: [Synth 8-256] done synthesizing module 'gesture_axi_ctrl' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_axi_ctrl.vhd:60]
+INFO: [Synth 8-638] synthesizing module 'gesture_replay_source' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_replay_source.vhd:27]
+INFO: [Synth 8-256] done synthesizing module 'gesture_replay_source' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_replay_source.vhd:27]
+INFO: [Synth 8-638] synthesizing module 'gesture_ring_writer' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_ring_writer.vhd:26]
+INFO: [Synth 8-226] default block is never used [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_ring_writer.vhd:70]
+INFO: [Synth 8-256] done synthesizing module 'gesture_ring_writer' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_ring_writer.vhd:26]
+INFO: [Synth 8-256] done synthesizing module 'gesture_pl_core' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_pl_core.vhd:101]
+INFO: [Synth 8-256] done synthesizing module 'gesture_pl_raw_replay' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/rtl/gesture_variants.vhd:239]
+INFO: [Synth 8-256] done synthesizing module 'design_1_u_pl_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_raw_replay/gesture_snn_raw_replay.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/synth/design_1_u_pl_0.vhd:86]
+INFO: [Synth 8-7129] Port s_axi_awprot[2] in module gesture_axi_ctrl is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awprot[1] in module gesture_axi_ctrl is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awprot[0] in module gesture_axi_ctrl is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_arprot[2] in module gesture_axi_ctrl is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_arprot[1] in module gesture_axi_ctrl is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_arprot[0] in module gesture_axi_ctrl is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[11] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[10] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[9] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[8] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[11] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[10] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[9] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[8] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port clk5 in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port rst5_n in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port miso in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_s_tready in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tvalid in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[23] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[22] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[21] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[20] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[19] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[18] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[17] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[16] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[15] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[14] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[13] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[12] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[11] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[10] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[9] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[8] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[7] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[6] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[5] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[4] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[3] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[2] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[1] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port fir_m_tdata[0] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_ap_done in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_ap_idle in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_ap_ready in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_in_tready in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[15] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[14] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[13] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[12] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[11] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[10] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[9] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[8] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[7] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[6] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[5] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[4] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[3] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[2] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[1] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tdata[0] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tvalid in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tkeep[1] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tkeep[0] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tstrb[1] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tstrb[0] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_out_tlast[0] in module gesture_pl_core is either unconnected or has no load
+INFO: [Synth 8-7129] Port iir_framing_error[0] in module gesture_pl_core is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2526.012 ; gain = 622.000 ; free physical = 14658 ; free virtual = 22352
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2537.887 ; gain = 633.875 ; free physical = 14656 ; free virtual = 22350
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:05 . Memory (MB): peak = 2537.887 ; gain = 633.875 ; free physical = 14656 ; free virtual = 22350
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2537.887 ; gain = 0.000 ; free physical = 14656 ; free virtual = 22350
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2651.656 ; gain = 0.000 ; free physical = 14664 ; free virtual = 22357
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00.03 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2651.691 ; gain = 0.000 ; free physical = 14660 ; free virtual = 22354
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2651.691 ; gain = 747.680 ; free physical = 14683 ; free virtual = 22383
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2659.660 ; gain = 755.648 ; free physical = 14683 ; free virtual = 22382
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:10 ; elapsed = 00:00:10 . Memory (MB): peak = 2659.660 ; gain = 755.648 ; free physical = 14683 ; free virtual = 22382
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:10 ; elapsed = 00:00:11 . Memory (MB): peak = 2659.660 ; gain = 755.648 ; free physical = 14675 ; free virtual = 22376
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   15 Bit       Adders := 1     
+	   2 Input    2 Bit       Adders := 1     
++---Registers : 
+	              128 Bit    Registers := 1     
+	               96 Bit    Registers := 1     
+	               32 Bit    Registers := 6     
+	                8 Bit    Registers := 2     
+	                4 Bit    Registers := 1     
+	                2 Bit    Registers := 2     
+	                1 Bit    Registers := 18    
++---Muxes : 
+	   2 Input   32 Bit        Muxes := 9     
+	   9 Input   32 Bit        Muxes := 4     
+	   4 Input   32 Bit        Muxes := 1     
+	   2 Input    1 Bit        Muxes := 25    
+	   9 Input    1 Bit        Muxes := 6     
+	   3 Input    1 Bit        Muxes := 1     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port s_axi_bresp[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port s_axi_bresp[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port s_axi_rresp[1] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port s_axi_rresp[0] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[31] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[30] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[29] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[28] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[27] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[26] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[25] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[24] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[23] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[22] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[21] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[20] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[19] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[18] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[17] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[16] driven by constant 0
+INFO: [Synth 8-3917] design design_1_u_pl_0 has port ring0_bram_addr[15] driven by constant 0
+INFO: [Synth 8-7129] Port s_axi_awaddr[11] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[10] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[9] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awaddr[8] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awprot[2] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awprot[1] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_awprot[0] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[11] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[10] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[9] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_araddr[8] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_arprot[2] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_arprot[1] in module design_1_u_pl_0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_axi_arprot[0] in module design_1_u_pl_0 is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2659.660 ; gain = 755.648 ; free physical = 14552 ; free virtual = 22254
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2659.660 ; gain = 755.648 ; free physical = 14551 ; free virtual = 22254
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2659.660 ; gain = 755.648 ; free physical = 14548 ; free virtual = 22250
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2773.473 ; gain = 869.461 ; free physical = 14225 ; free virtual = 21928
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2773.473 ; gain = 869.461 ; free physical = 14217 ; free virtual = 21920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2773.473 ; gain = 869.461 ; free physical = 14217 ; free virtual = 21920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2773.473 ; gain = 869.461 ; free physical = 14217 ; free virtual = 21920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2773.473 ; gain = 869.461 ; free physical = 14217 ; free virtual = 21920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2773.473 ; gain = 869.461 ; free physical = 14217 ; free virtual = 21920
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-------+------+
+|      |Cell   |Count |
++------+-------+------+
+|1     |CARRY4 |    40|
+|2     |LUT1   |     6|
+|3     |LUT2   |    21|
+|4     |LUT3   |    13|
+|5     |LUT4   |    18|
+|6     |LUT5   |    27|
+|7     |LUT6   |   164|
+|8     |FDRE   |   612|
++------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2773.473 ; gain = 869.461 ; free physical = 14217 ; free virtual = 21920
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:15 . Memory (MB): peak = 2773.473 ; gain = 755.656 ; free physical = 14217 ; free virtual = 21920
+Synthesis Optimization Complete : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2776.441 ; gain = 869.461 ; free physical = 14217 ; free virtual = 21920
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2787.348 ; gain = 0.000 ; free physical = 14202 ; free virtual = 21904
+INFO: [Netlist 29-17] Analyzing 40 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2940.000 ; gain = 0.000 ; free physical = 14392 ; free virtual = 22094
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 923f36f6
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+138 Infos, 0 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:22 ; elapsed = 00:00:20 . Memory (MB): peak = 2942.969 ; gain = 1228.535 ; free physical = 14383 ; free virtual = 22087
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1769.259; main = 1769.259; forked = 207.717
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3689.141; main = 2942.973; forked = 1037.480
+INFO: [Coretcl 2-1174] Renamed 5 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2966.980 ; gain = 0.000 ; free physical = 14383 ; free virtual = 22086
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_snn_raw_replay/gesture_snn_raw_replay.runs/design_1_u_pl_0_synth_1/design_1_u_pl_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_u_pl_0_utilization_synth.rpt -pb design_1_u_pl_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 21:36:40 2026...

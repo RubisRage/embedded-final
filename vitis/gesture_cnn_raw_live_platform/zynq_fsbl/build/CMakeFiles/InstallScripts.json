@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/vitis/gesture_cnn_raw_live_platform/zynq_fsbl/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

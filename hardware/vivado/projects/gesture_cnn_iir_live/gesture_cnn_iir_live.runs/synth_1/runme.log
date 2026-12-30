@@ -1,0 +1,339 @@
+
+*** Running vivado
+    with args -log design_1_wrapper.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 24 21:57:34 2026
+# Process ID         : 1531495
+# Current directory  : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1
+# Command line       : vivado -log design_1_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_wrapper.tcl
+# Log file           : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/design_1_wrapper.vds
+# Journal file       : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/vivado.jou
+# Running On         : yoga
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 445 w/ Radeon 840M
+# CPU Frequency      : 4307.031 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 32929 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41519 MB
+# Available Virtual  : 23033 MB
+#-----------------------------------------------------------
+
+****** Vivado v2026.1 (64-bit)
+  **** SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+  **** IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+  **** SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+  **** Start of session at: Thu Dec 24 21:57:34 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source design_1_wrapper.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/cnn_accel/build_iir/hls/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/iir_filter/build_syn/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip'.
+INFO: [Project 1-5698] Found the below utility IPs instantiated in block design /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.srcs/sources_1/bd/design_1/design_1.bd which have equivalent inline hdl with improved performance and reduced diskspace.
+It is recommended to migrate these utility IPs to inline hdl  using the command upgrade_project -migrate_to_inline_hdl.  The utility IPs may be deprecated in future releases.
+More information on inline hdl is available in UG994.
+Utility IP Component Instances:
+ design_1_const_zero_1b_0
+design_1_const_zero_1b_r1_0
+Command: synth_design -top design_1_wrapper -part xc7z020clg400-1
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy default
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1531705
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2456.355 ; gain = 516.398 ; free physical = 17160 ; free virtual = 21715
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'design_1_wrapper' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd:48]
+INFO: [Synth 8-3491] module 'design_1' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:15' bound to instance 'design_1_i' of component 'design_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd:82]
+INFO: [Synth 8-638] synthesizing module 'design_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:52]
+INFO: [Synth 8-3491] module 'design_1_clk_wiz_0_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_clk_wiz_0_0_stub.vhdl:6' bound to instance 'clk_wiz_0' of component 'design_1_clk_wiz_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1015]
+INFO: [Synth 8-638] synthesizing module 'design_1_clk_wiz_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_clk_wiz_0_0_stub.vhdl:17]
+INFO: [Synth 8-3491] module 'design_1_const_zero_1b_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_const_zero_1b_0/synth/design_1_const_zero_1b_0.v:53' bound to instance 'const_zero_1b' of component 'design_1_const_zero_1b_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1021]
+INFO: [Synth 8-6157] synthesizing module 'design_1_const_zero_1b_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_const_zero_1b_0/synth/design_1_const_zero_1b_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'xlconstant_v1_1_11_xlconstant' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/ff42/hdl/xlconstant_v1_1_rfs.v:68]
+INFO: [Synth 8-6155] done synthesizing module 'xlconstant_v1_1_11_xlconstant' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/ff42/hdl/xlconstant_v1_1_rfs.v:68]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_const_zero_1b_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_const_zero_1b_0/synth/design_1_const_zero_1b_0.v:53]
+INFO: [Synth 8-3491] module 'design_1_const_zero_1b_r1_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_const_zero_1b_r1_0/synth/design_1_const_zero_1b_r1_0.v:53' bound to instance 'const_zero_1b_r1' of component 'design_1_const_zero_1b_r1_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1025]
+INFO: [Synth 8-6157] synthesizing module 'design_1_const_zero_1b_r1_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_const_zero_1b_r1_0/synth/design_1_const_zero_1b_r1_0.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_const_zero_1b_r1_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_const_zero_1b_r1_0/synth/design_1_const_zero_1b_r1_0.v:53]
+INFO: [Synth 8-3491] module 'design_1_iir_filter_0_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_iir_filter_0_0_stub.vhdl:6' bound to instance 'iir_filter_0' of component 'design_1_iir_filter_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1029]
+INFO: [Synth 8-638] synthesizing module 'design_1_iir_filter_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_iir_filter_0_0_stub.vhdl:41]
+INFO: [Synth 8-3491] module 'design_1_input_bram_ctrl_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_input_bram_ctrl_0_stub.vhdl:6' bound to instance 'input_bram_ctrl' of component 'design_1_input_bram_ctrl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1053]
+INFO: [Synth 8-638] synthesizing module 'design_1_input_bram_ctrl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_input_bram_ctrl_0_stub.vhdl:58]
+INFO: [Synth 8-3491] module 'design_1_model_core_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_model_core_0_stub.vhdl:6' bound to instance 'model_core' of component 'design_1_model_core_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1096]
+INFO: [Synth 8-638] synthesizing module 'design_1_model_core_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_model_core_0_stub.vhdl:80]
+INFO: [Synth 8-3491] module 'design_1_model_input_bram_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_model_input_bram_0_stub.vhdl:6' bound to instance 'model_input_bram' of component 'design_1_model_input_bram_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1159]
+INFO: [Synth 8-638] synthesizing module 'design_1_model_input_bram_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_model_input_bram_0_stub.vhdl:25]
+INFO: [Synth 8-3491] module 'design_1_processing_system7_0_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_processing_system7_0_0_stub.vhdl:6' bound to instance 'processing_system7_0' of component 'design_1_processing_system7_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1170]
+INFO: [Synth 8-638] synthesizing module 'design_1_processing_system7_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_processing_system7_0_0_stub.vhdl:83]
+INFO: [Synth 8-3491] module 'design_1_ring0_bram_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring0_bram_0_stub.vhdl:6' bound to instance 'ring0_bram' of component 'design_1_ring0_bram_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1238]
+INFO: [Synth 8-638] synthesizing module 'design_1_ring0_bram_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring0_bram_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'design_1_ring0_bram_ctrl_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring0_bram_ctrl_0_stub.vhdl:6' bound to instance 'ring0_bram_ctrl' of component 'design_1_ring0_bram_ctrl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1256]
+INFO: [Synth 8-638] synthesizing module 'design_1_ring0_bram_ctrl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring0_bram_ctrl_0_stub.vhdl:58]
+INFO: [Synth 8-3491] module 'design_1_ring1_bram_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring1_bram_0_stub.vhdl:6' bound to instance 'ring1_bram' of component 'design_1_ring1_bram_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1299]
+INFO: [Synth 8-638] synthesizing module 'design_1_ring1_bram_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring1_bram_0_stub.vhdl:32]
+INFO: [Synth 8-3491] module 'design_1_ring1_bram_ctrl_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring1_bram_ctrl_0_stub.vhdl:6' bound to instance 'ring1_bram_ctrl' of component 'design_1_ring1_bram_ctrl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1317]
+INFO: [Synth 8-638] synthesizing module 'design_1_ring1_bram_ctrl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_ring1_bram_ctrl_0_stub.vhdl:58]
+INFO: [Synth 8-3491] module 'design_1_rst_imu_5M_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_rst_imu_5M_0_stub.vhdl:6' bound to instance 'rst_imu_5M' of component 'design_1_rst_imu_5M_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1360]
+INFO: [Synth 8-638] synthesizing module 'design_1_rst_imu_5M_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_rst_imu_5M_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'design_1_rst_ps7_0_100M_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_rst_ps7_0_100M_0_stub.vhdl:6' bound to instance 'rst_ps7_0_100M' of component 'design_1_rst_ps7_0_100M_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1373]
+INFO: [Synth 8-638] synthesizing module 'design_1_rst_ps7_0_100M_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_rst_ps7_0_100M_0_stub.vhdl:28]
+INFO: [Synth 8-3491] module 'design_1_smartconnect_0_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_smartconnect_0_0_stub.vhdl:6' bound to instance 'smartconnect_0' of component 'design_1_smartconnect_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1386]
+INFO: [Synth 8-638] synthesizing module 'design_1_smartconnect_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_smartconnect_0_0_stub.vhdl:212]
+INFO: [Synth 8-3491] module 'design_1_u_pl_0' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_u_pl_0_stub.vhdl:6' bound to instance 'u_pl' of component 'design_1_u_pl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:1583]
+INFO: [Synth 8-638] synthesizing module 'design_1_u_pl_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/.Xil/Vivado-1531495-yoga/realtime/design_1_u_pl_0_stub.vhdl:78]
+INFO: [Synth 8-256] done synthesizing module 'design_1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/synth/design_1.vhd:52]
+INFO: [Synth 8-256] done synthesizing module 'design_1_wrapper' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/hdl/design_1_wrapper.vhd:48]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2563.293 ; gain = 623.336 ; free physical = 17066 ; free virtual = 21627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2563.293 ; gain = 623.336 ; free physical = 17066 ; free virtual = 21627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 2563.293 ; gain = 623.336 ; free physical = 17066 ; free virtual = 21627
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2563.293 ; gain = 0.000 ; free physical = 17066 ; free virtual = 21627
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_processing_system7_0_0/design_1_processing_system7_0_0/design_1_processing_system7_0_0_in_context.xdc] for cell 'design_1_i/processing_system7_0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_100M'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0/design_1_rst_ps7_0_100M_0_in_context.xdc] for cell 'design_1_i/rst_ps7_0_100M'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_in_context.xdc] for cell 'design_1_i/clk_wiz_0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0/design_1_clk_wiz_0_0_in_context.xdc] for cell 'design_1_i/clk_wiz_0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_rst_imu_5M_0/design_1_rst_imu_5M_0/design_1_rst_imu_5M_0_in_context.xdc] for cell 'design_1_i/rst_imu_5M'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_rst_imu_5M_0/design_1_rst_imu_5M_0/design_1_rst_imu_5M_0_in_context.xdc] for cell 'design_1_i/rst_imu_5M'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/design_1_u_pl_0/design_1_u_pl_0_in_context.xdc] for cell 'design_1_i/u_pl'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_u_pl_0/design_1_u_pl_0/design_1_u_pl_0_in_context.xdc] for cell 'design_1_i/u_pl'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_model_core_0/design_1_model_core_0/design_1_model_core_0_in_context.xdc] for cell 'design_1_i/model_core'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_model_core_0/design_1_model_core_0/design_1_model_core_0_in_context.xdc] for cell 'design_1_i/model_core'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_model_input_bram_0/design_1_model_input_bram_0/design_1_model_input_bram_0_in_context.xdc] for cell 'design_1_i/model_input_bram'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_model_input_bram_0/design_1_model_input_bram_0/design_1_model_input_bram_0_in_context.xdc] for cell 'design_1_i/model_input_bram'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_input_bram_ctrl_0/design_1_input_bram_ctrl_0/design_1_input_bram_ctrl_0_in_context.xdc] for cell 'design_1_i/input_bram_ctrl'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_input_bram_ctrl_0/design_1_input_bram_ctrl_0/design_1_input_bram_ctrl_0_in_context.xdc] for cell 'design_1_i/input_bram_ctrl'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring0_bram_0/design_1_ring0_bram_0/design_1_ring0_bram_0_in_context.xdc] for cell 'design_1_i/ring0_bram'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring0_bram_0/design_1_ring0_bram_0/design_1_ring0_bram_0_in_context.xdc] for cell 'design_1_i/ring0_bram'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring0_bram_ctrl_0/design_1_ring0_bram_ctrl_0/design_1_ring1_bram_ctrl_0_in_context.xdc] for cell 'design_1_i/ring0_bram_ctrl'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring0_bram_ctrl_0/design_1_ring0_bram_ctrl_0/design_1_ring1_bram_ctrl_0_in_context.xdc] for cell 'design_1_i/ring0_bram_ctrl'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring1_bram_0/design_1_ring1_bram_0/design_1_ring0_bram_0_in_context.xdc] for cell 'design_1_i/ring1_bram'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring1_bram_0/design_1_ring1_bram_0/design_1_ring0_bram_0_in_context.xdc] for cell 'design_1_i/ring1_bram'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring1_bram_ctrl_0/design_1_ring1_bram_ctrl_0/design_1_ring1_bram_ctrl_0_in_context.xdc] for cell 'design_1_i/ring1_bram_ctrl'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_ring1_bram_ctrl_0/design_1_ring1_bram_ctrl_0/design_1_ring1_bram_ctrl_0_in_context.xdc] for cell 'design_1_i/ring1_bram_ctrl'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_iir_filter_0_0/design_1_iir_filter_0_0/design_1_iir_filter_0_0_in_context.xdc] for cell 'design_1_i/iir_filter_0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_iir_filter_0_0/design_1_iir_filter_0_0/design_1_iir_filter_0_0_in_context.xdc] for cell 'design_1_i/iir_filter_0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/design_1_smartconnect_0_0/design_1_smartconnect_0_0_in_context.xdc] for cell 'design_1_i/smartconnect_0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/design_1_smartconnect_0_0/design_1_smartconnect_0_0_in_context.xdc] for cell 'design_1_i/smartconnect_0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/constraints/pynq_z2_live_io.xdc]
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/constraints/pynq_z2_live_io.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/constraints/pynq_z2_live_io.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_wrapper_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_wrapper_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2610.945 ; gain = 0.000 ; free physical = 17042 ; free virtual = 21610
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.01 . Memory (MB): peak = 2610.980 ; gain = 0.000 ; free physical = 17042 ; free virtual = 21610
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design_1_i/model_input_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design_1_i/ring0_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+WARNING: [Timing 38-316] Clock period '20.000' specified during out-of-context synthesis of instance 'design_1_i/ring1_bram' at clock pin 'clka' is different from the actual clock period '10.000', this can lead to different synthesis results.
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2610.980 ; gain = 671.023 ; free physical = 16766 ; free virtual = 21350
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:11 ; elapsed = 00:00:12 . Memory (MB): peak = 2618.949 ; gain = 678.992 ; free physical = 16766 ; free virtual = 21350
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2618.949 ; gain = 678.992 ; free physical = 16727 ; free virtual = 21316
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:12 ; elapsed = 00:00:12 . Memory (MB): peak = 2618.949 ; gain = 678.992 ; free physical = 16675 ; free virtual = 21265
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:13 ; elapsed = 00:00:13 . Memory (MB): peak = 2618.949 ; gain = 678.992 ; free physical = 16604 ; free virtual = 21207
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2738.887 ; gain = 798.930 ; free physical = 16542 ; free virtual = 21189
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2738.887 ; gain = 798.930 ; free physical = 16542 ; free virtual = 21189
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:16 ; elapsed = 00:00:16 . Memory (MB): peak = 2749.902 ; gain = 809.945 ; free physical = 16534 ; free virtual = 21181
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.715 ; gain = 1014.758 ; free physical = 19504 ; free virtual = 24623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.715 ; gain = 1014.758 ; free physical = 19504 ; free virtual = 24623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.715 ; gain = 1014.758 ; free physical = 19504 ; free virtual = 24623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.715 ; gain = 1014.758 ; free physical = 19504 ; free virtual = 24623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.715 ; gain = 1014.758 ; free physical = 19504 ; free virtual = 24623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.715 ; gain = 1014.758 ; free physical = 19504 ; free virtual = 24623
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++------+--------------------------------+----------+
+|      |BlackBox name                   |Instances |
++------+--------------------------------+----------+
+|1     |design_1_clk_wiz_0_0            |         1|
+|2     |design_1_iir_filter_0_0         |         1|
+|3     |design_1_input_bram_ctrl_0      |         1|
+|4     |design_1_model_core_0           |         1|
+|5     |design_1_model_input_bram_0     |         1|
+|6     |design_1_processing_system7_0_0 |         1|
+|7     |design_1_ring0_bram_0           |         1|
+|8     |design_1_ring0_bram_ctrl_0      |         1|
+|9     |design_1_ring1_bram_0           |         1|
+|10    |design_1_ring1_bram_ctrl_0      |         1|
+|11    |design_1_rst_imu_5M_0           |         1|
+|12    |design_1_rst_ps7_0_100M_0       |         1|
+|13    |design_1_smartconnect_0_0       |         1|
+|14    |design_1_u_pl_0                 |         1|
++------+--------------------------------+----------+
+
+Report Cell Usage: 
++------+-------------------------------------+------+
+|      |Cell                                 |Count |
++------+-------------------------------------+------+
+|1     |design_1_clk_wiz_0_0_bbox            |     1|
+|2     |design_1_iir_filter_0_0_bbox         |     1|
+|3     |design_1_input_bram_ctrl_0_bbox      |     1|
+|4     |design_1_model_core_0_bbox           |     1|
+|5     |design_1_model_input_bram_0_bbox     |     1|
+|6     |design_1_processing_system7_0_0_bbox |     1|
+|7     |design_1_ring0_bram_0_bbox           |     1|
+|8     |design_1_ring0_bram_ctrl_0_bbox      |     1|
+|9     |design_1_ring1_bram_0_bbox           |     1|
+|10    |design_1_ring1_bram_ctrl_0_bbox      |     1|
+|11    |design_1_rst_imu_5M_0_bbox           |     1|
+|12    |design_1_rst_ps7_0_100M_0_bbox       |     1|
+|13    |design_1_smartconnect_0_0_bbox       |     1|
+|14    |design_1_u_pl_0_bbox                 |     1|
+|15    |IBUF                                 |     1|
+|16    |OBUF                                 |     6|
++------+-------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.715 ; gain = 1014.758 ; free physical = 19504 ; free virtual = 24623
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:17 ; elapsed = 00:00:18 . Memory (MB): peak = 2954.715 ; gain = 967.070 ; free physical = 19488 ; free virtual = 24607
+Synthesis Optimization Complete : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 2954.723 ; gain = 1014.758 ; free physical = 19488 ; free virtual = 24607
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 2954.723 ; gain = 0.000 ; free physical = 19488 ; free virtual = 24607
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2954.723 ; gain = 0.000 ; free physical = 19639 ; free virtual = 24758
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: ecdbe43c
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+60 Infos, 3 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:26 ; elapsed = 00:00:25 . Memory (MB): peak = 2954.750 ; gain = 1214.637 ; free physical = 19620 ; free virtual = 24741
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 1909.641; main = 1909.641; forked = 207.789
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 3648.426; main = 2954.719; forked = 1037.477
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 2978.727 ; gain = 0.000 ; free physical = 19620 ; free virtual = 24741
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/synth_1/design_1_wrapper.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_wrapper_utilization_synth.rpt -pb design_1_wrapper_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 21:58:05 2026...

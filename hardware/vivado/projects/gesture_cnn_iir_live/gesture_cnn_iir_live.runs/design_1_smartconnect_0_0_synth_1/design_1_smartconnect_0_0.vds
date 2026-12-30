@@ -1,0 +1,872 @@
+INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detected. Your current license is active and will expire on 03-sep-2027.
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:01:26 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Dec 24 21:53:17 2026
+# Process ID         : 1469838
+# Current directory  : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/design_1_smartconnect_0_0_synth_1
+# Command line       : vivado -log design_1_smartconnect_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_smartconnect_0_0.tcl
+# Log file           : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/design_1_smartconnect_0_0_synth_1/design_1_smartconnect_0_0.vds
+# Journal file       : /home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/design_1_smartconnect_0_0_synth_1/vivado.jou
+# Running On         : yoga
+# Platform           : Ubuntu
+# Operating System   : Ubuntu 24.04.5 LTS
+# Processor Detail   : AMD Ryzen AI 7 445 w/ Radeon 840M
+# CPU Frequency      : 2969.369 MHz
+# CPU Physical cores : 6
+# CPU Logical cores  : 12
+# Host memory        : 32929 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 41519 MB
+# Available Virtual  : 11725 MB
+#-----------------------------------------------------------
+source design_1_smartconnect_0_0.tcl -notrace
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/cnn_accel/build_iir/hls/impl/ip'.
+INFO: [IP_Flow 19-1700] Loaded user IP repository '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/hls/iir_filter/build_syn/hls/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip'.
+Command: synth_design -top design_1_smartconnect_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Vivado_Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 7 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1470807
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 2452.785 ; gain = 515.977 ; free physical = 2589 ; free virtual = 7498
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_smartconnect_0_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/synth/design_1_smartconnect_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:10]
+INFO: [Synth 8-6157] synthesizing module 'clk_map_imp_1NMB928' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2604]
+INFO: [Synth 8-638] synthesizing module 'bd_48ac_psr_aclk_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_1/synth/bd_48ac_psr_aclk_0.vhd:74]
+	Parameter C_FAMILY bound to: zynq - type: string 
+	Parameter C_EXT_RST_WIDTH bound to: 4 - type: integer 
+	Parameter C_AUX_RST_WIDTH bound to: 1 - type: integer 
+	Parameter C_EXT_RESET_HIGH bound to: 1'b0 
+	Parameter C_AUX_RESET_HIGH bound to: 1'b0 
+	Parameter C_NUM_BUS_RST bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_RST bound to: 1 - type: integer 
+	Parameter C_NUM_INTERCONNECT_ARESETN bound to: 1 - type: integer 
+	Parameter C_NUM_PERP_ARESETN bound to: 1 - type: integer 
+INFO: [Synth 8-3491] module 'proc_sys_reset' declared at '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1243' bound to instance 'U0' of component 'proc_sys_reset' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_1/synth/bd_48ac_psr_aclk_0.vhd:139]
+INFO: [Synth 8-638] synthesizing module 'proc_sys_reset' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_inst' to cell 'FDRE' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1371]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR' to cell 'FDRE' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1387]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_BSR_N' to cell 'FDRE' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1413]
+	Parameter INIT bound to: 1'b1 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER' to cell 'FDRE' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1436]
+	Parameter INIT bound to: 1'b0 
+INFO: [Synth 8-113] binding component instance 'FDRE_PER_N' to cell 'FDRE' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1460]
+INFO: [Synth 8-638] synthesizing module 'lpf' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
+INFO: [Synth 8-3491] module 'SRL16' declared at '/home/rubisrage/xilinx-sdu/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170733' bound to instance 'POR_SRL_I' of component 'SRL16' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:873]
+INFO: [Synth 8-6157] synthesizing module 'SRL16' [/home/rubisrage/xilinx-sdu/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170733]
+INFO: [Synth 8-6155] done synthesizing module 'SRL16' (0#1) [/home/rubisrage/xilinx-sdu/2026.1/Vivado/scripts/rt/data/unisim_comp.v:170733]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_EXT' of component 'xpm_cdc_single' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:968]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_single' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_single' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152]
+	Parameter DEST_SYNC_FF bound to: 4 - type: integer 
+	Parameter INIT_SYNC_FF bound to: 0 - type: integer 
+	Parameter SIM_ASSERT_CHK bound to: 0 - type: integer 
+	Parameter SRC_INPUT_REG bound to: 0 - type: integer 
+INFO: [Synth 8-3491] module 'xpm_cdc_single' declared at '/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:152' bound to instance 'ACT_LO_AUX' of component 'xpm_cdc_single' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1015]
+INFO: [Synth 8-256] done synthesizing module 'lpf' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:821]
+INFO: [Synth 8-638] synthesizing module 'sequence_psr' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
+INFO: [Synth 8-638] synthesizing module 'upcnt_n' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'upcnt_n' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:126]
+INFO: [Synth 8-256] done synthesizing module 'sequence_psr' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:304]
+INFO: [Synth 8-256] done synthesizing module 'proc_sys_reset' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ipshared/9438/hdl/proc_sys_reset_v5_0_rfs.vhd:1302]
+INFO: [Synth 8-256] done synthesizing module 'bd_48ac_psr_aclk_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_1/synth/bd_48ac_psr_aclk_0.vhd:74]
+WARNING: [Synth 8-7071] port 'mb_reset' of module 'bd_48ac_psr_aclk_0' is unconnected for instance 'psr_aclk' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2665]
+WARNING: [Synth 8-7071] port 'bus_struct_reset' of module 'bd_48ac_psr_aclk_0' is unconnected for instance 'psr_aclk' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2665]
+WARNING: [Synth 8-7071] port 'peripheral_reset' of module 'bd_48ac_psr_aclk_0' is unconnected for instance 'psr_aclk' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2665]
+WARNING: [Synth 8-7071] port 'peripheral_aresetn' of module 'bd_48ac_psr_aclk_0' is unconnected for instance 'psr_aclk' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2665]
+WARNING: [Synth 8-7023] instance 'psr_aclk' of module 'bd_48ac_psr_aclk_0' has 10 connections declared, but only 6 given [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2665]
+INFO: [Synth 8-6155] done synthesizing module 'clk_map_imp_1NMB928' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2604]
+INFO: [Synth 8-6157] synthesizing module 'm00_exit_pipeline_imp_CVVFJV' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2674]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m00e_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_28/synth/bd_48ac_m00e_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_cdc_async_rst' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1175]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_cdc_async_rst' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/hdl/xpm_cdc.sv:1175]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m00e_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_28/synth/bd_48ac_m00e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm00_exit_pipeline_imp_CVVFJV' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2674]
+INFO: [Synth 8-6157] synthesizing module 'm00_nodes_imp_Z1B1P3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2972]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m00arn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_23/synth/bd_48ac_m00arn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized0' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized0' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized0' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized0' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m00arn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_23/synth/bd_48ac_m00arn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m00awn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_25/synth/bd_48ac_m00awn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m00awn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_25/synth/bd_48ac_m00awn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m00bn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_27/synth/bd_48ac_m00bn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized1' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized1' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized1' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized1' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized2' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized2' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized2' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized2' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m00bn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_27/synth/bd_48ac_m00bn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m00rn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_24/synth/bd_48ac_m00rn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized3' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized3' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized3' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized3' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m00rn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_24/synth/bd_48ac_m00rn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m00wn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_26/synth/bd_48ac_m00wn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized4' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized4' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized4' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized4' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized5' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized5' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized5' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized5' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m00wn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_26/synth/bd_48ac_m00wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm00_nodes_imp_Z1B1P3' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2972]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m00s2a_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_22/synth/bd_48ac_m00s2a_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m00s2a_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_22/synth/bd_48ac_m00s2a_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'm01_exit_pipeline_imp_FWTRCR' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3223]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m01e_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_35/synth/bd_48ac_m01e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m01e_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_35/synth/bd_48ac_m01e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm01_exit_pipeline_imp_FWTRCR' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3223]
+INFO: [Synth 8-6157] synthesizing module 'm01_nodes_imp_1R2BU3L' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3465]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m01arn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_30/synth/bd_48ac_m01arn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m01arn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_30/synth/bd_48ac_m01arn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m01awn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_32/synth/bd_48ac_m01awn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m01awn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_32/synth/bd_48ac_m01awn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m01bn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_34/synth/bd_48ac_m01bn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m01bn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_34/synth/bd_48ac_m01bn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m01rn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_31/synth/bd_48ac_m01rn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m01rn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_31/synth/bd_48ac_m01rn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m01wn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_33/synth/bd_48ac_m01wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m01wn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_33/synth/bd_48ac_m01wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm01_nodes_imp_1R2BU3L' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3465]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m01s2a_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_29/synth/bd_48ac_m01s2a_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m01s2a_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_29/synth/bd_48ac_m01s2a_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'm02_exit_pipeline_imp_19C6Z' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3716]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m02e_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_42/synth/bd_48ac_m02e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m02e_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_42/synth/bd_48ac_m02e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm02_exit_pipeline_imp_19C6Z' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3716]
+INFO: [Synth 8-6157] synthesizing module 'm02_nodes_imp_185W3JU' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3958]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m02arn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_37/synth/bd_48ac_m02arn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m02arn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_37/synth/bd_48ac_m02arn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m02awn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_39/synth/bd_48ac_m02awn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m02awn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_39/synth/bd_48ac_m02awn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m02bn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_41/synth/bd_48ac_m02bn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m02bn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_41/synth/bd_48ac_m02bn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m02rn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_38/synth/bd_48ac_m02rn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m02rn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_38/synth/bd_48ac_m02rn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m02wn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_40/synth/bd_48ac_m02wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m02wn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_40/synth/bd_48ac_m02wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm02_nodes_imp_185W3JU' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:3958]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m02s2a_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_36/synth/bd_48ac_m02s2a_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m02s2a_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_36/synth/bd_48ac_m02s2a_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'm03_exit_pipeline_imp_6E233V' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:4209]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m03e_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_49/synth/bd_48ac_m03e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m03e_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_49/synth/bd_48ac_m03e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm03_exit_pipeline_imp_6E233V' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:4209]
+INFO: [Synth 8-6157] synthesizing module 'm03_nodes_imp_LEW7G' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:4507]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m03arn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_44/synth/bd_48ac_m03arn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m03arn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_44/synth/bd_48ac_m03arn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m03awn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_46/synth/bd_48ac_m03awn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m03awn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_46/synth/bd_48ac_m03awn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m03bn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_48/synth/bd_48ac_m03bn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m03bn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_48/synth/bd_48ac_m03bn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m03rn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_45/synth/bd_48ac_m03rn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m03rn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_45/synth/bd_48ac_m03rn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m03wn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_47/synth/bd_48ac_m03wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m03wn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_47/synth/bd_48ac_m03wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm03_nodes_imp_LEW7G' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:4507]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m03s2a_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_43/synth/bd_48ac_m03s2a_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m03s2a_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_43/synth/bd_48ac_m03s2a_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'm04_exit_pipeline_imp_VUVFY3' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:4758]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m04e_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_56/synth/bd_48ac_m04e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m04e_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_56/synth/bd_48ac_m04e_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm04_exit_pipeline_imp_VUVFY3' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:4758]
+INFO: [Synth 8-6157] synthesizing module 'm04_nodes_imp_STY0R0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:5056]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m04arn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_51/synth/bd_48ac_m04arn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m04arn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_51/synth/bd_48ac_m04arn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m04awn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_53/synth/bd_48ac_m04awn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m04awn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_53/synth/bd_48ac_m04awn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m04bn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_55/synth/bd_48ac_m04bn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m04bn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_55/synth/bd_48ac_m04bn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m04rn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_52/synth/bd_48ac_m04rn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m04rn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_52/synth/bd_48ac_m04rn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m04wn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_54/synth/bd_48ac_m04wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m04wn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_54/synth/bd_48ac_m04wn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'm04_nodes_imp_STY0R0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:5056]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_m04s2a_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_50/synth/bd_48ac_m04s2a_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_m04s2a_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_50/synth/bd_48ac_m04s2a_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s00a2s_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_10/synth/bd_48ac_s00a2s_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s00a2s_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_10/synth/bd_48ac_s00a2s_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 's00_entry_pipeline_imp_1C3JDRS' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:5307]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s00mmu_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_7/synth/bd_48ac_s00mmu_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s00mmu_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_7/synth/bd_48ac_s00mmu_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s00sic_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_9/synth/bd_48ac_s00sic_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s00sic_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_9/synth/bd_48ac_s00sic_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s00tr_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_8/synth/bd_48ac_s00tr_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s00tr_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_8/synth/bd_48ac_s00tr_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 's00_entry_pipeline_imp_1C3JDRS' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:5307]
+INFO: [Synth 8-6157] synthesizing module 's00_nodes_imp_1FAO4F6' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:5883]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_sarn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_11/synth/bd_48ac_sarn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized6' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized6' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized6' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized6' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized7' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized7' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized7' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized7' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_sarn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_11/synth/bd_48ac_sarn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_sawn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_13/synth/bd_48ac_sawn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_sawn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_13/synth/bd_48ac_sawn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_sbn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_15/synth/bd_48ac_sbn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized8' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized8' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized8' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized8' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_sbn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_15/synth/bd_48ac_sbn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_srn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_12/synth/bd_48ac_srn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized9' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized9' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized9' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized9' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_srn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_12/synth/bd_48ac_srn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_swn_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_14/synth/bd_48ac_swn_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_sdpram__parameterized10' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6157] synthesizing module 'xpm_memory_base__parameterized10' [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_base__parameterized10' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:54]
+INFO: [Synth 8-6155] done synthesizing module 'xpm_memory_sdpram__parameterized10' (0#1) [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/hdl/xpm_memory.sv:9011]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_swn_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_14/synth/bd_48ac_swn_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 's00_nodes_imp_1FAO4F6' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:5883]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s01a2s_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_19/synth/bd_48ac_s01a2s_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s01a2s_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_19/synth/bd_48ac_s01a2s_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 's01_entry_pipeline_imp_F11SX8' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6125]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s01mmu_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_16/synth/bd_48ac_s01mmu_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s01mmu_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_16/synth/bd_48ac_s01mmu_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s01sic_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_18/synth/bd_48ac_s01sic_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s01sic_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_18/synth/bd_48ac_s01sic_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_s01tr_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_17/synth/bd_48ac_s01tr_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_s01tr_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_17/synth/bd_48ac_s01tr_0.sv:53]
+WARNING: [Synth 8-7071] port 'm_axi_arburst' of module 'bd_48ac_s01tr_0' is unconnected for instance 's01_transaction_regulator' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6350]
+WARNING: [Synth 8-7023] instance 's01_transaction_regulator' of module 'bd_48ac_s01tr_0' has 40 connections declared, but only 39 given [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6350]
+INFO: [Synth 8-6155] done synthesizing module 's01_entry_pipeline_imp_F11SX8' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6125]
+INFO: [Synth 8-6157] synthesizing module 's01_nodes_imp_AIXRF8' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6392]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_sarn_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_20/synth/bd_48ac_sarn_1.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_sarn_1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_20/synth/bd_48ac_sarn_1.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_srn_1' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_21/synth/bd_48ac_srn_1.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_srn_1' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_21/synth/bd_48ac_srn_1.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 's01_nodes_imp_AIXRF8' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6392]
+INFO: [Synth 8-6157] synthesizing module 'switchboards_imp_1MKJLH2' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6499]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_arsw_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_2/synth/bd_48ac_arsw_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_arsw_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_2/synth/bd_48ac_arsw_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_awsw_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_4/synth/bd_48ac_awsw_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_awsw_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_4/synth/bd_48ac_awsw_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_bsw_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_6/synth/bd_48ac_bsw_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_bsw_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_6/synth/bd_48ac_bsw_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_rsw_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_3/synth/bd_48ac_rsw_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_rsw_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_3/synth/bd_48ac_rsw_0.sv:53]
+INFO: [Synth 8-6157] synthesizing module 'bd_48ac_wsw_0' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_5/synth/bd_48ac_wsw_0.sv:53]
+INFO: [Common 17-14] Message 'Synth 8-6157' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac_wsw_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_5/synth/bd_48ac_wsw_0.sv:53]
+INFO: [Synth 8-6155] done synthesizing module 'switchboards_imp_1MKJLH2' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:6499]
+WARNING: [Synth 8-7071] port 'M01_SC_B_info' of module 'switchboards_imp_1MKJLH2' is unconnected for instance 'switchboards' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2430]
+WARNING: [Synth 8-7071] port 'M01_SC_B_payld' of module 'switchboards_imp_1MKJLH2' is unconnected for instance 'switchboards' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2430]
+WARNING: [Synth 8-7071] port 'M01_SC_B_req' of module 'switchboards_imp_1MKJLH2' is unconnected for instance 'switchboards' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2430]
+WARNING: [Synth 8-7071] port 'M01_SC_B_send' of module 'switchboards_imp_1MKJLH2' is unconnected for instance 'switchboards' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2430]
+WARNING: [Synth 8-7071] port 'S01_SC_AW_recv' of module 'switchboards_imp_1MKJLH2' is unconnected for instance 'switchboards' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2430]
+WARNING: [Synth 8-7071] port 'S01_SC_W_recv' of module 'switchboards_imp_1MKJLH2' is unconnected for instance 'switchboards' [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2430]
+WARNING: [Synth 8-7023] instance 'switchboards' of module 'switchboards_imp_1MKJLH2' has 177 connections declared, but only 171 given [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2430]
+INFO: [Synth 8-6155] done synthesizing module 'bd_48ac' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_smartconnect_0_0' (0#1) [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/synth/design_1_smartconnect_0_0.v:53]
+INFO: [Common 17-14] Message 'Synth 8-6155' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-3848] Net aresetn_out in module/entity clk_map_imp_1NMB928 does not have driver. [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/synth/bd_48ac.v:2640]
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-7129] Port aclk in module sc_util_v1_0_4_pipeline__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclken in module sc_util_v1_0_4_pipeline__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port areset in module sc_util_v1_0_4_pipeline__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[0] in module sc_util_v1_0_4_onehot_to_binary__parameterized3 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclk in module sc_util_v1_0_4_pipeline__parameterized7 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclken in module sc_util_v1_0_4_pipeline__parameterized7 is either unconnected or has no load
+INFO: [Synth 8-7129] Port areset in module sc_util_v1_0_4_pipeline__parameterized7 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[9] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[8] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[7] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[6] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[5] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[4] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[3] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[2] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[1] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[0] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[9] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[8] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[7] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[6] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[9] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[8] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[7] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[6] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[9] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[8] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[7] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[6] in module sc_switchboard_v1_0_9_top__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclk in module sc_util_v1_0_4_pipeline__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclken in module sc_util_v1_0_4_pipeline__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port areset in module sc_util_v1_0_4_pipeline__parameterized11 is either unconnected or has no load
+INFO: [Synth 8-7129] Port din[0] in module sc_util_v1_0_4_onehot_to_binary__parameterized4 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclk in module sc_util_v1_0_4_pipeline__parameterized6 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclken in module sc_util_v1_0_4_pipeline__parameterized6 is either unconnected or has no load
+INFO: [Synth 8-7129] Port areset in module sc_util_v1_0_4_pipeline__parameterized6 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[9] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[8] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[7] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[6] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[5] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[4] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[3] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[2] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[1] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[0] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[9] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[7] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[5] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[3] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[9] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[7] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[5] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[3] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[9] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[7] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[5] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[3] in module sc_switchboard_v1_0_9_top__parameterized1 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclk in module sc_util_v1_0_4_pipeline__parameterized5 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclken in module sc_util_v1_0_4_pipeline__parameterized5 is either unconnected or has no load
+INFO: [Synth 8-7129] Port areset in module sc_util_v1_0_4_pipeline__parameterized5 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[9] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[8] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[7] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[6] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[5] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[4] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[3] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[2] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[1] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[0] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[9] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[7] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[5] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[3] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[9] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[7] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[5] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_req[3] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[9] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[7] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[5] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_info[3] in module sc_switchboard_v1_0_9_top__parameterized0 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclk in module sc_util_v1_0_4_pipeline__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port aclken in module sc_util_v1_0_4_pipeline__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port areset in module sc_util_v1_0_4_pipeline__parameterized2 is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[9] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[8] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[7] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[6] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[5] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[4] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[3] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[2] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[1] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port connectivity[0] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[9] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[8] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[7] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Synth 8-7129] Port s_sc_send[6] in module sc_switchboard_v1_0_9_top is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:21 ; elapsed = 00:00:26 . Memory (MB): peak = 2869.715 ; gain = 932.906 ; free physical = 4245 ; free virtual = 9235
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:21 ; elapsed = 00:00:27 . Memory (MB): peak = 2869.715 ; gain = 932.906 ; free physical = 4106 ; free virtual = 9114
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:27 . Memory (MB): peak = 2869.715 ; gain = 932.906 ; free physical = 4106 ; free virtual = 9114
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 3205.988 ; gain = 0.000 ; free physical = 390 ; free virtual = 4542
+INFO: [Netlist 29-17] Analyzing 1 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/ooc.xdc] for cell 'inst'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_1/bd_48ac_psr_aclk_0_board.xdc] for cell 'inst/clk_map/psr_aclk/U0'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/bd_0/ip/ip_1/bd_48ac_psr_aclk_0_board.xdc] for cell 'inst/clk_map/psr_aclk/U0'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/smartconnect.xdc] for cell 'inst'
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.gen/sources_1/bd/design_1/ip/design_1_smartconnect_0_0/smartconnect.xdc] for cell 'inst'
+Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/design_1_smartconnect_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/design_1_smartconnect_0_0_synth_1/dont_touch.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_cdc/tcl/xpm_cdc_single.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_smartconnect_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_smartconnect_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [/home/rubisrage/tools/xilinx-sdu/2026.1/data/ip/xpm/xpm_memory/tcl/xpm_memory_xdc.tcl]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/design_1_smartconnect_0_0_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/design_1_smartconnect_0_0_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+INFO: [Project 1-1714] 151 XPM XDC files have been applied to the design.
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00.11 ; elapsed = 00:00:00.11 . Memory (MB): peak = 3708.797 ; gain = 0.000 ; free physical = 3840 ; free virtual = 7906
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 1 instances were transformed.
+  SRL16 => SRL16E: 1 instance 
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 3708.832 ; gain = 0.000 ; free physical = 3654 ; free virtual = 7720
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:18 ; elapsed = 00:01:22 . Memory (MB): peak = 3708.832 ; gain = 1772.023 ; free physical = 5070 ; free virtual = 9220
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:01:18 ; elapsed = 00:01:22 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 5070 ; free virtual = 9219
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:01:18 ; elapsed = 00:01:22 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 5051 ; free virtual = 9200
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
+INFO: [Synth 8-802] inferred FSM for state register 'w_state_reg' in module 'sc_exit_v1_0_19_axilite_conv'
+INFO: [Synth 8-802] inferred FSM for state register 'r_state_reg' in module 'sc_exit_v1_0_19_axilite_conv'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-802] inferred FSM for state register 'gen_axi.gen_write.write_cs_reg' in module 'sc_mmu_v1_0_16_decerr_slave'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_endpoint.w_state_reg' in module 'sc_mmu_v1_0_16_top'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_endpoint.r_state_reg' in module 'sc_mmu_v1_0_16_top'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-802] inferred FSM for state register 'aw_state_reg' in module 'sc_si_converter_v1_0_16_reduced_area'
+INFO: [Synth 8-802] inferred FSM for state register 'w_state_reg' in module 'sc_si_converter_v1_0_16_reduced_area'
+INFO: [Synth 8-802] inferred FSM for state register 'b_state_reg' in module 'sc_si_converter_v1_0_16_reduced_area'
+INFO: [Synth 8-802] inferred FSM for state register 'ar_state_reg' in module 'sc_si_converter_v1_0_16_reduced_area'
+INFO: [Synth 8-802] inferred FSM for state register 'r_state_reg' in module 'sc_si_converter_v1_0_16_reduced_area'
+INFO: [Synth 8-802] inferred FSM for state register 'rd_state_reg' in module 'sc_si_converter_v1_0_16_reduced_area'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'sc_transaction_regulator_v1_0_12_multithread'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_AB_reg_slice.state_reg' through user attribute
+INFO: [Synth 8-802] inferred FSM for state register 'gen_axi.gen_write.write_cs_reg' in module 'sc_mmu_v1_0_16_decerr_slave__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_endpoint.w_state_reg' in module 'sc_mmu_v1_0_16_top__parameterized0'
+INFO: [Synth 8-802] inferred FSM for state register 'gen_endpoint.r_state_reg' in module 'sc_mmu_v1_0_16_top__parameterized0'
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'gen_pipelined.state_reg' through user attribute
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  W_IDLE |                              000 | 00000000000000000000000000000000
+                    W_RX |                              001 | 00000000000000000000000000000001
+                    W_TX |                              010 | 00000000000000000000000000000010
+              W_COMPLETE |                              011 | 00000000000000000000000000000100
+               W_RECOVER |                              100 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'w_state_reg' using encoding 'sequential' in module 'sc_exit_v1_0_19_axilite_conv'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  R_IDLE |                               00 | 00000000000000000000000000000000
+                    R_RX |                               01 | 00000000000000000000000000000001
+                    R_TX |                               10 | 00000000000000000000000000000010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'r_state_reg' using encoding 'sequential' in module 'sc_exit_v1_0_19_axilite_conv'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+            P_WRITE_IDLE |                              001 |                               00
+            P_WRITE_DATA |                              010 |                               01
+            P_WRITE_RESP |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_axi.gen_write.write_cs_reg' using encoding 'one-hot' in module 'sc_mmu_v1_0_16_decerr_slave'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 | 00000000000000000000000000000000
+*
+                 W_STALL |                               01 | 00000000000000000000000000000001
+               W_PENDING |                               10 | 00000000000000000000000000000010
+                W_DECERR |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_endpoint.w_state_reg' using encoding 'sequential' in module 'sc_mmu_v1_0_16_top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 | 00000000000000000000000000000000
+*
+                 R_STALL |                               01 | 00000000000000000000000000000001
+               R_PENDING |                               10 | 00000000000000000000000000000010
+                R_DECERR |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_endpoint.r_state_reg' using encoding 'sequential' in module 'sc_mmu_v1_0_16_top'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  B_IDLE |                               00 | 00000000000000000000000000000000
+                 B_ACCUM |                               01 | 00000000000000000000000000000001
+                  B_INCR |                               10 | 00000000000000000000000000000010
+                   B_OUT |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'b_state_reg' using encoding 'sequential' in module 'sc_si_converter_v1_0_16_reduced_area'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  W_IDLE |                           000001 | 00000000000000000000000000000000
+             W_SINGLES_1 |                           000010 | 00000000000000000000000000000001
+               W_SINGLES |                           000100 | 00000000000000000000000000000010
+                  W_NULL |                           001000 | 00000000000000000000000000000100
+                  W_INCR |                           010000 | 00000000000000000000000000000011
+              W_COMPLETE |                           100000 | 00000000000000000000000000000101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'w_state_reg' using encoding 'one-hot' in module 'sc_si_converter_v1_0_16_reduced_area'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 AW_IDLE |                               00 | 00000000000000000000000000000000
+             AW_SINGLE_1 |                               01 | 00000000000000000000000000000010
+               AW_SINGLE |                               10 | 00000000000000000000000000000001
+                AW_BURST |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'aw_state_reg' using encoding 'sequential' in module 'sc_si_converter_v1_0_16_reduced_area'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  R_IDLE |                              000 | 00000000000000000000000000000000
+               R_SPLIT_1 |                              001 | 00000000000000000000000000000010
+                 R_SPLIT |                              010 | 00000000000000000000000000000001
+                  R_WAIT |                              011 | 00000000000000000000000000000101
+               R_SPLIT_2 |                              100 | 00000000000000000000000000000011
+                  R_INCR |                              101 | 00000000000000000000000000000100
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'r_state_reg' using encoding 'sequential' in module 'sc_si_converter_v1_0_16_reduced_area'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 RD_IDLE |                                0 | 00000000000000000000000000000000
+                 RD_DATA |                                1 | 00000000000000000000000000000001
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'rd_state_reg' using encoding 'sequential' in module 'sc_si_converter_v1_0_16_reduced_area'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                 AR_IDLE |                               00 | 00000000000000000000000000000000
+               AR_SINGLE |                               01 | 00000000000000000000000000000001
+                AR_BURST |                               10 | 00000000000000000000000000000010
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'ar_state_reg' using encoding 'sequential' in module 'sc_si_converter_v1_0_16_reduced_area'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    INIT |                              000 | 00000000000000000000000000000000
+                    IDLE |                              001 | 00000000000000000000000000000001
+                DEADLOCK |                              010 | 00000000000000000000000000000010
+                OVERFLOW |                              011 | 00000000000000000000000000000100
+                ALLOCATE |                              100 | 00000000000000000000000000000011
+                 REFRESH |                              101 | 00000000000000000000000000000101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'sc_transaction_regulator_v1_0_12_multithread'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+            P_WRITE_IDLE |                              001 |                               00
+            P_WRITE_DATA |                              010 |                               01
+            P_WRITE_RESP |                              100 |                               10
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_axi.gen_write.write_cs_reg' using encoding 'one-hot' in module 'sc_mmu_v1_0_16_decerr_slave__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 | 00000000000000000000000000000000
+*
+                 W_STALL |                               01 | 00000000000000000000000000000001
+               W_PENDING |                               10 | 00000000000000000000000000000010
+                W_DECERR |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_endpoint.w_state_reg' using encoding 'sequential' in module 'sc_mmu_v1_0_16_top__parameterized0'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                  iSTATE |                               00 | 00000000000000000000000000000000
+*
+                 R_STALL |                               01 | 00000000000000000000000000000001
+               R_PENDING |                               10 | 00000000000000000000000000000010
+                R_DECERR |                               11 | 00000000000000000000000000000011
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'gen_endpoint.r_state_reg' using encoding 'sequential' in module 'sc_mmu_v1_0_16_top__parameterized0'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:27 ; elapsed = 00:01:31 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 4056 ; free virtual = 8256
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m00_nodes/m00_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m00_nodes/m00_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m00_nodes/m00_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m00_nodes/m00_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m00_nodes/m00_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
+INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_1/\m00_nodes/m00_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 3 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m00_nodes/m00_w_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m00_nodes/m00_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 74 to 57 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m01_nodes/m01_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m01_nodes/m01_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m01_nodes/m01_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m01_nodes/m01_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m01_nodes/m01_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
+INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_1/\m01_nodes/m01_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 3 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m01_nodes/m01_w_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m01_nodes/m01_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 74 to 57 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m02_nodes/m02_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m02_nodes/m02_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m02_nodes/m02_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m02_nodes/m02_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m02_nodes/m02_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
+INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_1/\m02_nodes/m02_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 3 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m02_nodes/m02_w_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m02_nodes/m02_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 74 to 57 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m03_nodes/m03_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m03_nodes/m03_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m03_nodes/m03_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m03_nodes/m03_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m03_nodes/m03_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
+INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_1/\m03_nodes/m03_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 3 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m03_nodes/m03_w_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m03_nodes/m03_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 74 to 57 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m04_nodes/m04_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m04_nodes/m04_ar_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m04_nodes/m04_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 18 bits of RAM  (inst/i_1/\m04_nodes/m04_aw_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 198 to 180 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m04_nodes/m04_b_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 2 
+INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_1/\m04_nodes/m04_r_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 19 to 3 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\m04_nodes/m04_w_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\m04_nodes/m04_w_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 74 to 57 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\s00_nodes/s00_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 22 to 5 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\s00_nodes/s00_aw_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 22 to 5 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\s00_nodes/s00_b_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 20 bits of RAM  (inst/i_1/\s00_nodes/s00_b_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 29 to 9 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\s00_nodes/s00_r_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 19 bits of RAM  (inst/i_1/\s00_nodes/s00_r_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 75 to 56 
+INFO: [Synth 8-12589] Found 16 bits of RAM  (inst/i_1/\s00_nodes/s00_w_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 22 to 6 
+INFO: [Synth 8-12589] Found 17 bits of RAM  (inst/i_1/\s01_nodes/s01_ar_node/inst /\inst_mi_handler/gen_normal_area.gen_fifo_req.inst_fifo_req/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 22 to 5 
+WARNING: [Synth 8-13161] RAM (inst/i_1/\s01_nodes/s01_r_node/inst /\inst_mi_handler/gen_normal_area.gen_node_prog_full.inst_node_prog_full/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) is optimized away because it doesn't have any load.
+WARNING: [Synth 8-6014] Unused sequential element gen_wr_a.gen_word_narrow.mem_reg was removed. 
+INFO: [Synth 8-12589] Found 19 bits of RAM  (inst/i_1/\s01_nodes/s01_r_node/inst /\inst_mi_handler/gen_normal_area.inst_fifo_node_payld/gen_xpm_memory_fifo.inst_fifo/gen_mem_rep[0].inst_xpm_memory /xpm_memory_base_inst/i_0) with no load. RAM width may be reduced from 75 to 56 
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:03:16 ; elapsed = 00:03:22 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13319 ; free virtual = 17670
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:03:19 ; elapsed = 00:03:25 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13322 ; free virtual = 17674
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:26 ; elapsed = 00:03:33 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13335 ; free virtual = 17688
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3332] Sequential element (gen_endpoint.decerr_slave_inst/FSM_onehot_gen_axi.gen_write.write_cs_reg[2]) is unused and will be removed from module sc_mmu_v1_0_16_top__parameterized0.
+INFO: [Synth 8-3332] Sequential element (gen_endpoint.decerr_slave_inst/FSM_onehot_gen_axi.gen_write.write_cs_reg[1]) is unused and will be removed from module sc_mmu_v1_0_16_top__parameterized0.
+INFO: [Synth 8-3332] Sequential element (gen_endpoint.decerr_slave_inst/FSM_onehot_gen_axi.gen_write.write_cs_reg[0]) is unused and will be removed from module sc_mmu_v1_0_16_top__parameterized0.
+INFO: [Synth 8-3332] Sequential element (FSM_sequential_gen_endpoint.w_state_reg[1]) is unused and will be removed from module sc_mmu_v1_0_16_top__parameterized0.
+INFO: [Synth 8-3332] Sequential element (FSM_sequential_gen_endpoint.w_state_reg[0]) is unused and will be removed from module sc_mmu_v1_0_16_top__parameterized0.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:31 ; elapsed = 00:03:38 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13337 ; free virtual = 17691
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:35 ; elapsed = 00:03:42 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13524 ; free virtual = 17879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:35 ; elapsed = 00:03:42 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13509 ; free virtual = 17863
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:36 ; elapsed = 00:03:43 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13394 ; free virtual = 17753
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:36 ; elapsed = 00:03:43 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13394 ; free virtual = 17753
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:36 ; elapsed = 00:03:43 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13371 ; free virtual = 17730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:36 ; elapsed = 00:03:43 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13371 ; free virtual = 17730
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |CARRY4   |    41|
+|2     |LUT1     |   491|
+|3     |LUT2     |   577|
+|4     |LUT3     |  1954|
+|5     |LUT4     |  1040|
+|6     |LUT5     |  1276|
+|7     |LUT6     |  1927|
+|8     |MUXF7    |     8|
+|9     |RAM16X1D |     5|
+|10    |RAM32M   |   197|
+|11    |RAM32X1D |    36|
+|12    |SRL16    |     1|
+|13    |SRL16E   |    56|
+|14    |SRLC32E  |     9|
+|15    |FDCE     |   225|
+|16    |FDRE     |  7111|
+|17    |FDSE     |   368|
++------+---------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:37 ; elapsed = 00:03:43 . Memory (MB): peak = 3716.801 ; gain = 1779.992 ; free physical = 13370 ; free virtual = 17729
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 36 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:50 ; elapsed = 00:02:58 . Memory (MB): peak = 3716.801 ; gain = 940.875 ; free physical = 13355 ; free virtual = 17716
+Synthesis Optimization Complete : Time (s): cpu = 00:03:37 ; elapsed = 00:03:43 . Memory (MB): peak = 3716.809 ; gain = 1779.992 ; free physical = 13355 ; free virtual = 17716
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.32 ; elapsed = 00:00:00.33 . Memory (MB): peak = 3716.809 ; gain = 0.000 ; free physical = 13391 ; free virtual = 17756
+INFO: [Netlist 29-17] Analyzing 288 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3772.828 ; gain = 0.000 ; free physical = 13314 ; free virtual = 17705
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 239 instances were transformed.
+  RAM16X1D => RAM32X1D (RAMD32(x2)): 5 instances
+  RAM32M => RAM32M (RAMD32(x6), RAMS32(x2)): 197 instances
+  RAM32X1D => RAM32X1D (RAMD32(x2)): 36 instances
+  SRL16 => SRL16E: 1 instance 
+
+Synth Design complete | Checksum: 316f33ac
+INFO: [Common 17-83] Releasing license: Vivado_Synthesis
+444 Infos, 51 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:50 ; elapsed = 00:03:55 . Memory (MB): peak = 3772.863 ; gain = 2051.711 ; free physical = 13302 ; free virtual = 17704
+INFO: [Common 17-2834] synth_design peak Physical Memory [PSS] (MB): overall = 2758.287; main = 2564.775; forked = 207.578
+INFO: [Common 17-2834] synth_design peak Virtual Memory [VSS] (MB): overall = 4754.281; main = 3772.832; forked = 1037.477
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.07 ; elapsed = 00:00:00.02 . Memory (MB): peak = 3796.840 ; gain = 0.000 ; free physical = 13297 ; free virtual = 17701
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/design_1_smartconnect_0_0_synth_1/design_1_smartconnect_0_0.dcp' has been generated.
+INFO: [Ipptcl 7-1612] Added synthesis output to IP cache for IP design_1_smartconnect_0_0, cache-ID = 8dd1967b127981fc
+INFO: [Coretcl 2-1174] Renamed 971 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00.05 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3796.840 ; gain = 0.000 ; free physical = 13200 ; free virtual = 17659
+INFO: [Common 17-1381] The checkpoint '/home/rubisrage/Projects/vivado-projects/assignment_final_notancutre/hardware/vivado/projects/gesture_cnn_iir_live/gesture_cnn_iir_live.runs/design_1_smartconnect_0_0_synth_1/design_1_smartconnect_0_0.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file design_1_smartconnect_0_0_utilization_synth.rpt -pb design_1_smartconnect_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 24 21:57:33 2026...

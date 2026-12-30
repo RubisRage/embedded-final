@@ -1,0 +1,67 @@
+# =============================================================================
+# Build artifacts and local tool state
+# =============================================================================
+# Everything here is regenerable from the tracked sources and frozen inputs
+# (see README.md). ml/results/, hardware/hls/generated/, vitis/firmware/ and
+# recording/hw/ are intentionally NOT ignored.
+
+# --- Python -----------------------------------------------------------------
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Defensive patterns for stray Vivado/Simulator work dirs anywhere
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+# *.runs/
+*.sim/
+# *.srcs/
+.Xil/
+xsim.dir/
+*.jou
+*.str
+*.backup
+*.wdb
+vivado*.log
+
+# --- Vitis HLS build work dirs ---------------------------------------------
+# Sources are the component C++/cfg files; build_*/ holds hls, syn, sim,
+# impl, logs, reports and the packaged IP zip.
+hardware/hls/*/build_*/
+hardware/hls/*/.Xil/
+*.hlscompile_summary
+*.hlsrun_csim_summary
+*.hlsrun_cosim_summary
+*.hlsrun_impl_summary
+*.hlsrun_package_summary
+
+# --- Vitis embedded workspace (final system) -------------------------------
+# Platform/application components, workspace metadata and per-variant staging
+# are generated from vitis/firmware/ and the
+# XSA in results/vivado/. Shared firmware sources live in vitis/firmware/.
+# vitis/gesture_*_platform/
+# vitis/gesture_*_app/
+vitis/_ide/
+vitis/.rigel_lopper/
+vitis/firmware/staging/
+
+# --- Vitis recorder workspace ----------------------------------------------
+# Produced in the recording Vitis workspace; sources live in recording/firmware/.
+recording/vitis/
+
+
+# --- Compiled host test helper ---------------------------------------------
+host/results/test_math_host
+
+# --- Editor / OS ------------------------------------------------------------
+.obsidian/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
